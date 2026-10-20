@@ -1,0 +1,287 @@
+ACUMEN STRATEGY
+Standard Operating Procedure
+Pod Initiative SOP
+Standard Operating Procedure
+SOP Name: Pod Initiative SOP 
+Department:
+ Biz Ops
+Version:
+ 2
+SOP Owner:
+  
+Biz Ops
+Effective Date: June 2026
+1. Purpose
+This SOP ensures Pod Managers (PMs) 
+operate
+ beyond individual execution and take an active leadership role within their Pod. PMs 
+are responsible for
+ 
+maintaining
+ visibility into FO activity, providing direction, 
+identifying
+ gaps, prioritizing work, and ensuring measurable progress toward team 
+objectives
+ 
+-
+ and for keeping the
+ Sales Leader
+ informed and equipped to act.
+Without this SOP:
+FOs may lack daily direction, causing dropped tasks and stalled pipeline activity.
+Escalations and blockers may go unnoticed by the S
+ales Leader
+ until they become urgent.
+Pod performance becomes inconsistent and unaccountable.
+2. Objective
+This SOP guarantees the following measurable outcomes:
+A minimum of two clear, actionable initiatives 
+are
+ assigned by the PM to each FO per day before the first Check
+-
+in.
+Zero undocumented exceptions 
+-
+ every initiative, escalation, and 
+Sales Leader
+ action item has a recorded owner and status.
+The PM completes a structured Audit before every Pod Initiative
+s are sent
+ to ensure initiatives are grounded in current Pod activity and data.
+3. Tier 1A 
+-
+ General Execution Requirements
+Defines what must be executed by the Pod Manager.
+3.1 Trigger
+This SOP is triggered by the completion of a 
+daily audit.
+3.2 Responsibilities
+The Pod Manager is responsible for:
+Completing
+ the Audit (refer to the Audit SOP) to understand current Pod status.
+Providing ongoing guidance and support to FOs.
+Ensuring critical tasks and opportunities are not overlooked.
+Prioritizing activities based on business needs and pipeline requirements.
+Course
+-
+correcting execution when necessary.
+Driving accountability and measurable progress across the Pod.
+Delivering the Sales Pod Update and Initiatives daily.
+3.3 Execution Steps
+#
+Who
+Action
+Output
+1
+Pod Manager
+Complete the Audit 
+(refer to the Audit SOP)
+Informed, current understanding of Pod status
+2
+Pod Manager
+Sales Pod Update and Initiatives
+Outreach Activity Chat*
+5
+Financial Outreach (each FO)
+Post Status Update in Outreach Activity Chat by 
+EOD everyday.
+FO
+ EOD
+ Status Update per FO
+3.4 Required Output
+Upon completion, the following must exist:
+Sales Pod Update and Initiatives
+Minimum 2 initiatives per FO logged in Outreach Activity Chat*
+FO EOD Status Update
+Each FO copies their assigned initiatives from the Sales Pod Update and Initiatives, appends ✅ or ❌ after each item, and 
+posts the updated section by 
+EOD everyday
+ to the Outreach Activity Chat
+3.4
+.1 Sales Pod Update and Initiatives
+Template:
+ 
+Pod Focus & Alignment
+Summary of team priorities, alignment discussions, key decisions, and focus areas for the day.
+FO Initiatives: Divided into 3 parts per FO
+Operations
+Maintenance of pipeline hygiene, CRM updates, training, compliance activities, and any operational work required to support pod execution.
+Note: "
+All CRM/Cadence due 
+tasks
+ status to be updated
+"
+ has to be a standard initiative under Operations for each FO 
+everyday
+.
+Outreach
+Email sequences, calling lists, channel
+-
+specific or contact
+-
+specific outreach activities, email volume targets, messaging feedback incorporation, roleplays, and outreach training.
+New Initiative / Idea
+New 
+process
+, strategy, template, experiment, or workflow designed to improve pod performance and effectiveness.
+3.4.2 FO EOD Status Update
+Trigger: This update is required from every FO at the end of each working day on which initiatives were assigned.
+Format:
+Each FO copies their own section from the Sales Pod Update and Initiatives posted by the Pod Manager in the Outreach Activity Chat. After each initiative item, the FO appends one of the following:
+✅  (green tick) if the initiative is complete
+❌  (
+red cross) if the initiative is not complete
+🟨
+ 
+In progress
+The FO does not reformat or restructure the section. The section header (FO name), category labels (Operations, Outreach, New Initiative / Idea), and initiative text are pasted as
+-
+is. Only the status emoji and any inline note are added.
+Example:
+Operations
+Prepare pre
+-
+meeting brief for Sean Ouye ✅
+All CRM/Cadence due tasks status to be updated
+ ✅
+Upload the David Klaus 
+call
+ recording to the Teams chat. ❌
+Outreach
+Complete assigned PHH Webinar follow
+-
+up emails. 
+🟨
+Deadline:
+ 
+Before 
+EOD everyday.
+Location:
+ Outreach Activity Chat (same channel as the Sales Pod Update and Initiatives).
+3.5 Compliance Standard
+Execution is compliant only if:
+A minimum of two initiatives have been assigned by the Pod Manager.
+Assigned initiatives are documented and visible in Outreach Activity Chat*
+Initiatives are clear, actionable, and attributable to a specific FO.
+Each FO has posted a Status Update in the Outreach Activity Chat by 
+EOD everyday
+, with ✅ or ❌ appended after every assigned initiative item.
+4. Tier 1B 
+-
+ Manager Oversight
+Defines structured oversight by the Pod Manager
+.
+4.1 Review Cadence
+Daily: Sales Pod Updates and Initiatives submission
+Weekly: Pod leadership review of initiative completion trends and recurring escalation themes.
+Bi
+-
+weekly: Compliance Report shared with Pod
+4.2 Manager Responsibilities
+The PM must:
+Confirm closure of FO action items.
+Confirm that every FO has posted their Status Update in the Outreach Activity Chat 
+by  
+EOD
+ 
+everyday
+.
+ 
+4.3 Escalation Trigger
+Escalation to Biz Ops is required when:
+A Daily Sales Pod Update and Initiatives is missed for two or more consecutive business days.
+All escalations must be documented.
+5. Tier 2 
+-
+ Governance & Audit
+Supports audit and compliance verification.
+5.1 RACI
+Step
+Responsible
+Accountable
+Consulted
+Informed
+Complete the Audit before Pod Initiative
+s
+Pod Manager
+Pod Manager
+FO
+-
+Assign ≥2 Pod Initiatives
+Pod Manager
+Pod Manager
+FO
+-
+Compliance review of Sales Pod Updates and Initiatives submission
+SOP Owner
+Biz Ops
+Biz Ops
+All Users
+5.2 Step Evidence Table
+Step
+Input
+Action
+Output
+Evidence Location
+FOs Log
+-
+in Message Review
+Pipeline/CRM status, prior recap
+PM reviews FOs activity & priorities
+Discussion notes
+Outreach Activity Chat*
+Assign Initiatives
+Pod Initiative
+s
+PM assigns ≥2 initiatives to FOs
+Sales Pod Update and Initiatives
+Outreach Activity Chat*
+5
+.3 SLA
+Completion time: Initiatives documented and visible by the first check
+-
+in.
+FO Status Update: 
+posted
+ 
+by
+ 
+EOD
+ 
+everyday
+ on the same day initiatives 
+are
+ assigned. No 
+carry
+-
+over
+ to the following day.
+5.4 Exceptions
+Qualifies as exception: PM absence (PTO/illness), system outage preventing logging, or no FOs activity to review on a given day.
+Approved by: Pod 
+Manager
+.
+All exceptions must be recorded.
+5.5 Compliance Checklist
+Requirement
+Yes
+No
+Evidence
+Minimum of two initiatives assigned to FOs by PM
+ 
+ 
+ Outreach Activity Chat*
+Initiatives are clear, actionable, and attributable to a specific FOs
+ 
+ 
+Outreach Activity Chat* 
+Each FO has posted a Status Update with ✅ or ❌ after every assigned initiative item by
+ EOD everyday
+-
+-
+Outreach Activity Chat
+Governance Footer
+Review Frequency: Monthly
+Approval Authority: Biz Ops
+Next Review Date: August 2026
+Repository Location: Biz Ops Sharepoint
