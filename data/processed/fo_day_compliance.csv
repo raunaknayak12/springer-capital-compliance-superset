@@ -1,0 +1,93 @@
+fo_key,fo_name,pod_group,report_date,weekday,week_start,biweekly_period,initiatives_reported,done,in_progress,not_done,eod_missed,violation_category,compliance_status,rule_violated
+alyssa.jayanti,Alyssa Jayanti,Alisa Outreach Activity*,2026-09-02,Wednesday,2026-08-31,P1: 24 Aug - 06 Sep 2026,0,0,0,0,True,Bad,Non-compliant,R1: Missed EOD update
+alyssa.jayanti,Alyssa Jayanti,Alisa Outreach Activity*,2026-09-07,Monday,2026-09-07,P2: 07 Sep - 20 Sep 2026,0,0,0,0,True,Bad,Non-compliant,R1: Missed EOD update
+alyssa.jayanti,Alyssa Jayanti,Alisa Outreach Activity*,2026-09-08,Tuesday,2026-09-07,P2: 07 Sep - 20 Sep 2026,0,0,0,0,True,Bad,Non-compliant,R1: Missed EOD update
+alyssa.jayanti,Alyssa Jayanti,Alisa Outreach Activity*,2026-09-09,Wednesday,2026-09-07,P2: 07 Sep - 20 Sep 2026,0,0,0,0,True,Bad,Non-compliant,R1: Missed EOD update
+alyssa.jayanti,Alyssa Jayanti,Alisa Outreach Activity*,2026-09-10,Thursday,2026-09-07,P2: 07 Sep - 20 Sep 2026,0,0,0,0,True,Bad,Non-compliant,R1: Missed EOD update
+alyssa.jayanti,Alyssa Jayanti,Alisa Outreach Activity*,2026-09-11,Friday,2026-09-07,P2: 07 Sep - 20 Sep 2026,0,0,0,0,True,Bad,Non-compliant,R1: Missed EOD update
+alyssa.jayanti,Alyssa Jayanti,Alisa Outreach Activity*,2026-09-14,Monday,2026-09-14,P2: 07 Sep - 20 Sep 2026,0,0,0,0,True,Bad,Non-compliant,R1: Missed EOD update
+alyssa.jayanti,Alyssa Jayanti,Alisa Outreach Activity*,2026-09-16,Wednesday,2026-09-14,P2: 07 Sep - 20 Sep 2026,0,0,0,0,True,Bad,Non-compliant,R1: Missed EOD update
+alyssa.jayanti,Alyssa Jayanti,Alisa Outreach Activity*,2026-09-17,Thursday,2026-09-14,P2: 07 Sep - 20 Sep 2026,0,0,0,0,True,Bad,Non-compliant,R1: Missed EOD update
+alyssa.jayanti,Alyssa Jayanti,Alisa Outreach Activity*,2026-09-18,Friday,2026-09-14,P2: 07 Sep - 20 Sep 2026,0,0,0,0,True,Bad,Non-compliant,R1: Missed EOD update
+alyssa.jayanti,Alyssa Jayanti,Alisa Outreach Activity*,2026-09-21,Monday,2026-09-21,P3: 21 Sep - 04 Oct 2026,0,0,0,0,True,Bad,Non-compliant,R1: Missed EOD update
+alyssa.jayanti,Alyssa Jayanti,Alisa Outreach Activity*,2026-09-22,Tuesday,2026-09-21,P3: 21 Sep - 04 Oct 2026,0,0,0,0,True,Bad,Non-compliant,R1: Missed EOD update
+alyssa.jayanti,Alyssa Jayanti,Alisa Outreach Activity*,2026-09-23,Wednesday,2026-09-21,P3: 21 Sep - 04 Oct 2026,0,0,0,0,True,Bad,Non-compliant,R1: Missed EOD update
+alyssa.jayanti,Alyssa Jayanti,Alisa Outreach Activity*,2026-09-24,Thursday,2026-09-21,P3: 21 Sep - 04 Oct 2026,0,0,0,0,True,Bad,Non-compliant,R1: Missed EOD update
+alyssa.jayanti,Alyssa Jayanti,Alisa Outreach Activity*,2026-09-25,Friday,2026-09-21,P3: 21 Sep - 04 Oct 2026,0,0,0,0,True,Bad,Non-compliant,R1: Missed EOD update
+alyssa.jayanti,Alyssa Jayanti,Alisa Outreach Activity*,2026-09-28,Monday,2026-09-28,P3: 21 Sep - 04 Oct 2026,0,0,0,0,True,Bad,Non-compliant,R1: Missed EOD update
+avani,Avani,Alisa Outreach Activity*,2026-08-31,Monday,2026-08-31,P1: 24 Aug - 06 Sep 2026,9,9,0,0,False,Good,Compliant,None
+faith.benjamin,Faith Benjamin,Bhushan's Internal Pod,2026-09-08,Tuesday,2026-09-07,P2: 07 Sep - 20 Sep 2026,7,7,0,0,False,Good,Compliant,None
+faith.benjamin,Faith Benjamin,Bhushan's Internal Pod,2026-09-09,Wednesday,2026-09-07,P2: 07 Sep - 20 Sep 2026,8,8,0,0,False,Good,Compliant,None
+faith.benjamin,Faith Benjamin,Bhushan's Internal Pod,2026-09-10,Thursday,2026-09-07,P2: 07 Sep - 20 Sep 2026,7,7,0,0,False,Good,Compliant,None
+faith.benjamin,Faith Benjamin,Bhushan's Internal Pod,2026-09-11,Friday,2026-09-07,P2: 07 Sep - 20 Sep 2026,8,6,1,1,False,Good,Compliant,None
+faith.benjamin,Faith Benjamin,Bhushan's Internal Pod,2026-09-14,Monday,2026-09-14,P2: 07 Sep - 20 Sep 2026,14,12,0,2,False,Good,Compliant,None
+faith.benjamin,Faith Benjamin,Bhushan's Internal Pod,2026-09-15,Tuesday,2026-09-14,P2: 07 Sep - 20 Sep 2026,8,4,0,4,False,Good,Compliant,None
+faith.benjamin,Faith Benjamin,Bhushan's Internal Pod,2026-09-16,Wednesday,2026-09-14,P2: 07 Sep - 20 Sep 2026,9,1,6,2,False,Good,Compliant,None
+faith.benjamin,Faith Benjamin,Bhushan's Internal Pod,2026-09-17,Thursday,2026-09-14,P2: 07 Sep - 20 Sep 2026,6,5,1,0,False,Good,Compliant,None
+faith.benjamin,Faith Benjamin,Bhushan's Internal Pod,2026-09-18,Friday,2026-09-14,P2: 07 Sep - 20 Sep 2026,7,5,1,1,False,Good,Compliant,None
+faith.benjamin,Faith Benjamin,Bhushan's Internal Pod,2026-09-21,Monday,2026-09-21,P3: 21 Sep - 04 Oct 2026,8,8,0,0,False,Good,Compliant,None
+faith.benjamin,Faith Benjamin,Bhushan's Internal Pod,2026-09-22,Tuesday,2026-09-21,P3: 21 Sep - 04 Oct 2026,14,7,6,1,False,Good,Compliant,None
+faith.benjamin,Faith Benjamin,Bhushan's Internal Pod,2026-09-23,Wednesday,2026-09-21,P3: 21 Sep - 04 Oct 2026,8,5,0,3,False,Good,Compliant,None
+faith.benjamin,Faith Benjamin,Bhushan's Internal Pod,2026-09-24,Thursday,2026-09-21,P3: 21 Sep - 04 Oct 2026,3,2,0,1,False,Good,Compliant,None
+faith.benjamin,Faith Benjamin,Bhushan's Internal Pod,2026-09-25,Friday,2026-09-21,P3: 21 Sep - 04 Oct 2026,7,5,0,2,False,Good,Compliant,None
+faith.benjamin,Faith Benjamin,Bhushan's Internal Pod,2026-09-28,Monday,2026-09-28,P3: 21 Sep - 04 Oct 2026,6,3,2,1,False,Good,Compliant,None
+faith.benjamin,Faith Benjamin,Bhushan's POD,2026-09-02,Wednesday,2026-08-31,P1: 24 Aug - 06 Sep 2026,9,3,6,0,False,Good,Compliant,None
+faith.benjamin,Faith Benjamin,Bhushan's POD,2026-09-03,Thursday,2026-08-31,P1: 24 Aug - 06 Sep 2026,6,1,4,1,False,Good,Compliant,None
+faith.benjamin,Faith Benjamin,Bhushan's POD,2026-09-04,Friday,2026-08-31,P1: 24 Aug - 06 Sep 2026,7,7,0,0,False,Good,Compliant,None
+faith.benjamin,Faith Benjamin,Bhushan's POD,2026-09-07,Monday,2026-09-07,P2: 07 Sep - 20 Sep 2026,8,3,5,0,False,Good,Compliant,None
+mateen.hussain,Mateen Hussain,Bhushan's Internal Pod,2026-09-09,Wednesday,2026-09-07,P2: 07 Sep - 20 Sep 2026,12,12,0,0,False,Good,Compliant,None
+mateen.hussain,Mateen Hussain,Bhushan's Internal Pod,2026-09-10,Thursday,2026-09-07,P2: 07 Sep - 20 Sep 2026,12,12,0,0,False,Good,Compliant,None
+mateen.hussain,Mateen Hussain,Bhushan's Internal Pod,2026-09-11,Friday,2026-09-07,P2: 07 Sep - 20 Sep 2026,13,12,0,1,False,Good,Compliant,None
+mateen.hussain,Mateen Hussain,Bhushan's Internal Pod,2026-09-14,Monday,2026-09-14,P2: 07 Sep - 20 Sep 2026,15,11,0,4,False,Good,Compliant,None
+mateen.hussain,Mateen Hussain,Bhushan's Internal Pod,2026-09-15,Tuesday,2026-09-14,P2: 07 Sep - 20 Sep 2026,14,14,0,0,False,Good,Compliant,None
+mateen.hussain,Mateen Hussain,Bhushan's Internal Pod,2026-09-17,Thursday,2026-09-14,P2: 07 Sep - 20 Sep 2026,10,10,0,0,False,Good,Compliant,None
+mateen.hussain,Mateen Hussain,Bhushan's Internal Pod,2026-09-23,Wednesday,2026-09-21,P3: 21 Sep - 04 Oct 2026,15,13,0,2,False,Good,Compliant,None
+mateen.hussain,Mateen Hussain,Bhushan's Internal Pod,2026-09-24,Thursday,2026-09-21,P3: 21 Sep - 04 Oct 2026,14,13,0,1,False,Good,Compliant,None
+mateen.hussain,Mateen Hussain,Bhushan's Internal Pod,2026-09-25,Friday,2026-09-21,P3: 21 Sep - 04 Oct 2026,14,14,0,0,False,Good,Compliant,None
+mateen.hussain,Mateen Hussain,Bhushan's Internal Pod,2026-09-28,Monday,2026-09-28,P3: 21 Sep - 04 Oct 2026,12,12,0,0,False,Good,Compliant,None
+mateen.hussain,Mateen Hussain,Bhushan's POD,2026-08-28,Friday,2026-08-24,P1: 24 Aug - 06 Sep 2026,11,10,0,1,False,Good,Compliant,None
+mateen.hussain,Mateen Hussain,Bhushan's POD,2026-08-31,Monday,2026-08-31,P1: 24 Aug - 06 Sep 2026,3,3,0,0,False,Good,Compliant,None
+mateen.hussain,Mateen Hussain,Bhushan's POD,2026-09-01,Tuesday,2026-08-31,P1: 24 Aug - 06 Sep 2026,12,12,0,0,False,Good,Compliant,None
+mateen.hussain,Mateen Hussain,Bhushan's POD,2026-09-02,Wednesday,2026-08-31,P1: 24 Aug - 06 Sep 2026,11,11,0,0,False,Good,Compliant,None
+mateen.hussain,Mateen Hussain,Bhushan's POD,2026-09-04,Friday,2026-08-31,P1: 24 Aug - 06 Sep 2026,11,10,0,1,False,Good,Compliant,None
+mateen.hussain,Mateen Hussain,Bhushan's POD,2026-09-07,Monday,2026-09-07,P2: 07 Sep - 20 Sep 2026,11,10,0,1,False,Good,Compliant,None
+mateen.hussain,Mateen Hussain,Bhushan's POD,2026-09-08,Tuesday,2026-09-07,P2: 07 Sep - 20 Sep 2026,13,9,0,4,False,Good,Compliant,None
+mateen.hussain,Mateen Hussain,Bhushan's POD,2026-09-16,Wednesday,2026-09-14,P2: 07 Sep - 20 Sep 2026,9,9,0,0,False,Good,Compliant,None
+mateen.hussain,Mateen Hussain,Bhushan's POD,2026-09-18,Friday,2026-09-14,P2: 07 Sep - 20 Sep 2026,12,9,0,3,False,Good,Compliant,None
+mateen.hussain,Mateen Hussain,Bhushan's POD,2026-09-21,Monday,2026-09-21,P3: 21 Sep - 04 Oct 2026,0,0,0,0,True,Bad,Non-compliant,R1: Missed EOD update
+mateen.hussain,Mateen Hussain,Bhushan's POD,2026-09-22,Tuesday,2026-09-21,P3: 21 Sep - 04 Oct 2026,0,0,0,0,True,Bad,Non-compliant,R1: Missed EOD update
+rahul.sinha,Rahul Sinha,Bhushan's Internal Pod,2026-09-08,Tuesday,2026-09-07,P2: 07 Sep - 20 Sep 2026,10,8,0,2,False,Good,Compliant,None
+rahul.sinha,Rahul Sinha,Bhushan's Internal Pod,2026-09-09,Wednesday,2026-09-07,P2: 07 Sep - 20 Sep 2026,10,7,0,3,False,Good,Compliant,None
+rahul.sinha,Rahul Sinha,Bhushan's Internal Pod,2026-09-10,Thursday,2026-09-07,P2: 07 Sep - 20 Sep 2026,10,6,4,0,False,Good,Compliant,None
+rahul.sinha,Rahul Sinha,Bhushan's Internal Pod,2026-09-14,Monday,2026-09-14,P2: 07 Sep - 20 Sep 2026,10,8,0,2,False,Good,Compliant,None
+rahul.sinha,Rahul Sinha,Bhushan's Internal Pod,2026-09-15,Tuesday,2026-09-14,P2: 07 Sep - 20 Sep 2026,10,8,0,2,False,Good,Compliant,None
+rahul.sinha,Rahul Sinha,Bhushan's Internal Pod,2026-09-18,Friday,2026-09-14,P2: 07 Sep - 20 Sep 2026,9,7,1,1,False,Good,Compliant,None
+rahul.sinha,Rahul Sinha,Bhushan's Internal Pod,2026-09-21,Monday,2026-09-21,P3: 21 Sep - 04 Oct 2026,12,9,0,3,False,Good,Compliant,None
+rahul.sinha,Rahul Sinha,Bhushan's Internal Pod,2026-09-22,Tuesday,2026-09-21,P3: 21 Sep - 04 Oct 2026,14,9,5,0,False,Good,Compliant,None
+rahul.sinha,Rahul Sinha,Bhushan's Internal Pod,2026-09-23,Wednesday,2026-09-21,P3: 21 Sep - 04 Oct 2026,10,7,0,3,False,Good,Compliant,None
+rahul.sinha,Rahul Sinha,Bhushan's Internal Pod,2026-09-24,Thursday,2026-09-21,P3: 21 Sep - 04 Oct 2026,6,6,0,0,False,Good,Compliant,None
+rahul.sinha,Rahul Sinha,Bhushan's POD,2026-09-02,Wednesday,2026-08-31,P1: 24 Aug - 06 Sep 2026,11,9,1,1,False,Good,Compliant,None
+rahul.sinha,Rahul Sinha,Bhushan's POD,2026-09-03,Thursday,2026-08-31,P1: 24 Aug - 06 Sep 2026,9,7,0,2,False,Good,Compliant,None
+rahul.sinha,Rahul Sinha,Bhushan's POD,2026-09-04,Friday,2026-08-31,P1: 24 Aug - 06 Sep 2026,9,7,2,0,False,Good,Compliant,None
+rahul.sinha,Rahul Sinha,Bhushan's POD,2026-09-07,Monday,2026-09-07,P2: 07 Sep - 20 Sep 2026,11,8,3,0,False,Good,Compliant,None
+rahul.sinha,Rahul Sinha,Bhushan's POD,2026-09-11,Friday,2026-09-07,P2: 07 Sep - 20 Sep 2026,0,0,0,0,True,Bad,Non-compliant,R1: Missed EOD update
+rahul.sinha,Rahul Sinha,Bhushan's POD,2026-09-16,Wednesday,2026-09-14,P2: 07 Sep - 20 Sep 2026,0,0,0,0,True,Bad,Non-compliant,R1: Missed EOD update
+rahul.sinha,Rahul Sinha,Bhushan's POD,2026-09-17,Thursday,2026-09-14,P2: 07 Sep - 20 Sep 2026,0,0,0,0,True,Bad,Non-compliant,R1: Missed EOD update
+rahul.sinha,Rahul Sinha,Bhushan's POD,2026-09-25,Friday,2026-09-21,P3: 21 Sep - 04 Oct 2026,0,0,0,0,True,Bad,Non-compliant,R1: Missed EOD update
+rahul.sinha,Rahul Sinha,Bhushan's POD,2026-09-28,Monday,2026-09-28,P3: 21 Sep - 04 Oct 2026,0,0,0,0,True,Bad,Non-compliant,R1: Missed EOD update
+vicky.nandakumar,Vicky Nandakumar,Alisa Outreach Activity*,2026-09-02,Wednesday,2026-08-31,P1: 24 Aug - 06 Sep 2026,0,0,0,0,True,Bad,Non-compliant,R1: Missed EOD update
+vicky.nandakumar,Vicky Nandakumar,Alisa Outreach Activity*,2026-09-07,Monday,2026-09-07,P2: 07 Sep - 20 Sep 2026,0,0,0,0,True,Bad,Non-compliant,R1: Missed EOD update
+vicky.nandakumar,Vicky Nandakumar,Alisa Outreach Activity*,2026-09-08,Tuesday,2026-09-07,P2: 07 Sep - 20 Sep 2026,0,0,0,0,True,Bad,Non-compliant,R1: Missed EOD update
+vicky.nandakumar,Vicky Nandakumar,Alisa Outreach Activity*,2026-09-09,Wednesday,2026-09-07,P2: 07 Sep - 20 Sep 2026,0,0,0,0,True,Bad,Non-compliant,R1: Missed EOD update
+vicky.nandakumar,Vicky Nandakumar,Alisa Outreach Activity*,2026-09-10,Thursday,2026-09-07,P2: 07 Sep - 20 Sep 2026,0,0,0,0,True,Bad,Non-compliant,R1: Missed EOD update
+vicky.nandakumar,Vicky Nandakumar,Alisa Outreach Activity*,2026-09-11,Friday,2026-09-07,P2: 07 Sep - 20 Sep 2026,0,0,0,0,True,Bad,Non-compliant,R1: Missed EOD update
+vicky.nandakumar,Vicky Nandakumar,Alisa Outreach Activity*,2026-09-14,Monday,2026-09-14,P2: 07 Sep - 20 Sep 2026,0,0,0,0,True,Bad,Non-compliant,R1: Missed EOD update
+vicky.nandakumar,Vicky Nandakumar,Alisa Outreach Activity*,2026-09-16,Wednesday,2026-09-14,P2: 07 Sep - 20 Sep 2026,0,0,0,0,True,Bad,Non-compliant,R1: Missed EOD update
+vicky.nandakumar,Vicky Nandakumar,Alisa Outreach Activity*,2026-09-17,Thursday,2026-09-14,P2: 07 Sep - 20 Sep 2026,0,0,0,0,True,Bad,Non-compliant,R1: Missed EOD update
+vicky.nandakumar,Vicky Nandakumar,Alisa Outreach Activity*,2026-09-18,Friday,2026-09-14,P2: 07 Sep - 20 Sep 2026,0,0,0,0,True,Bad,Non-compliant,R1: Missed EOD update
+vicky.nandakumar,Vicky Nandakumar,Alisa Outreach Activity*,2026-09-21,Monday,2026-09-21,P3: 21 Sep - 04 Oct 2026,0,0,0,0,True,Bad,Non-compliant,R1: Missed EOD update
+vicky.nandakumar,Vicky Nandakumar,Alisa Outreach Activity*,2026-09-22,Tuesday,2026-09-21,P3: 21 Sep - 04 Oct 2026,0,0,0,0,True,Bad,Non-compliant,R1: Missed EOD update
+vicky.nandakumar,Vicky Nandakumar,Alisa Outreach Activity*,2026-09-23,Wednesday,2026-09-21,P3: 21 Sep - 04 Oct 2026,0,0,0,0,True,Bad,Non-compliant,R1: Missed EOD update
+vicky.nandakumar,Vicky Nandakumar,Alisa Outreach Activity*,2026-09-24,Thursday,2026-09-21,P3: 21 Sep - 04 Oct 2026,0,0,0,0,True,Bad,Non-compliant,R1: Missed EOD update
+vicky.nandakumar,Vicky Nandakumar,Alisa Outreach Activity*,2026-09-25,Friday,2026-09-21,P3: 21 Sep - 04 Oct 2026,0,0,0,0,True,Bad,Non-compliant,R1: Missed EOD update
+vicky.nandakumar,Vicky Nandakumar,Alisa Outreach Activity*,2026-09-28,Monday,2026-09-28,P3: 21 Sep - 04 Oct 2026,0,0,0,0,True,Bad,Non-compliant,R1: Missed EOD update
