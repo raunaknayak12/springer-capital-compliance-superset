@@ -1,0 +1,79 @@
+services:
+  db:
+    image: postgres:15-alpine
+    container_name: superset_db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: superset
+      POSTGRES_PASSWORD: superset
+      POSTGRES_DB: compliance
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./sql/01_schema.sql:/docker-entrypoint-initdb.d/01_schema.sql:ro
+      - ./sql/03_views.sql:/docker-entrypoint-initdb.d/03_views.sql:ro
+      - ./data/processed/compliance_events_clean.csv:/docker-entrypoint-initdb.d/compliance_events_clean.csv:ro
+      - ./sql/02_load.sql:/docker-entrypoint-initdb.d/02_load.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U superset -d compliance"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  redis:
+    image: redis:7-alpine
+    container_name: superset_redis
+    restart: unless-stopped
+    ports:
+      - "6379:6379"
+
+  superset-init:
+    image: apache/superset:3.1.0
+    container_name: superset_init
+    depends_on:
+      db:
+        condition: service_healthy
+      redis:
+        condition: service_started
+    environment:
+      SUPERSET_SECRET_KEY: "TEST_SUPERSET_SECRET_KEY_SPRINGER_CAPITAL_2026_BIZOPS"
+      SQLALCHEMY_DATABASE_URI: "postgresql+psycopg2://superset:superset@db:5432/compliance"
+    volumes:
+      - ./superset/dashboard_export.zip:/app/dashboard_export.zip:ro
+    entrypoint: >
+      /bin/sh -c "
+      echo 'Starting Superset Database Migrations...' &&
+      superset db upgrade &&
+      echo 'Creating Administrative User...' &&
+      superset fab create-admin --username Intern_Management --firstname Springer --lastname BizOps --email jbirch@glynac.ai --password AR2002!! &&
+      echo 'Initializing Roles and Permissions...' &&
+      superset init &&
+      echo 'Importing Compliance Dashboard Bundle...' &&
+      superset import-dashboards -p /app/dashboard_export.zip -u Intern_Management || true &&
+      echo 'Superset Initialization Complete!'
+      "
+
+  superset:
+    image: apache/superset:3.1.0
+    container_name: superset_app
+    restart: unless-stopped
+    depends_on:
+      superset-init:
+        condition: service_completed_successfully
+      db:
+        condition: service_healthy
+      redis:
+        condition: service_started
+    ports:
+      - "8088:8088"
+    environment:
+      SUPERSET_SECRET_KEY: "TEST_SUPERSET_SECRET_KEY_SPRINGER_CAPITAL_2026_BIZOPS"
+      SQLALCHEMY_DATABASE_URI: "postgresql+psycopg2://superset:superset@db:5432/compliance"
+    volumes:
+      - superset_home:/app/superset_home
+      - ./superset/dashboard_export.zip:/app/dashboard_export.zip:ro
+
+volumes:
+  pgdata:
+  superset_home:
