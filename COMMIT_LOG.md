@@ -17,3 +17,13 @@
 | C13 | `29a583d` | 2026-10-21 | Raunak Nayak | docs: add Superset setup notes |
 | C14 | `c32e496` | 2026-10-21 | Raunak Nayak | feat(showcase): add static page scaffold and data bundle |
 | C15 | `6e67ecd` | 2026-10-21 | Raunak Nayak | feat(showcase): add KPIs, charts and working native filters |
+| C16 | `4b18c2f` | 2026-10-21 | Raunak Nayak | docs: refresh commit log |
+| C17 | `4a58c22` | 2026-10-22 | Raunak Nayak | feat(superset): add datasets, 17 charts, and 4-tab dashboard with native filters |
+| C18 | `7d302d4` | 2026-10-22 | Raunak Nayak | chore(superset): export dashboard bundle |
+| C19 | `dd6c2df` | 2026-10-27 | Raunak Nayak | feat(superset): add standalone dashboard exporter and export zip bundle |
+| C20 | `378da70` | 2026-10-27 | Raunak Nayak | test(validation): add automated end-to-end compliance test suite |
+| C21 | `6e622c6` | 2026-10-27 | Raunak Nayak | feat(showcase): add Superset architecture & deployment tab, CSV export, and print stylesheet |
+| C22 | `a5058e8` | 2026-10-27 | Raunak Nayak | docs: add comprehensive Biz Ops Executive Compliance Report |
+| C23 | `2a81533` | 2026-10-27 | Raunak Nayak | ci: add CI and GitHub Pages deployment templates in ci/workflows |
+| C24 | `9154a5a` | 2026-10-27 | Raunak Nayak | chore(repo): update .gitignore for temporary upload duplicates and SQLite journals |
+| C25 | `0bd76ca` | 2026-10-27 | Raunak Nayak | docs: update and expand comprehensive project README and Superset guide |
