@@ -926,6 +926,22 @@
         </div>
         
         <div style="padding: 1.5rem;">
+          <!-- Quick Copy Actions -->
+          <div style="display: flex; gap: 0.75rem; flex-wrap: wrap; margin-bottom: 1.5rem;">
+            <button class="btn-reset" onclick="copyText('http://localhost:8088', this)">
+              <svg width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              <span>Copy URL: http://localhost:8088</span>
+            </button>
+            <button class="btn-reset" onclick="copyText('superset/dashboard_export.zip', this)">
+              <svg width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              <span>Copy Path: superset/dashboard_export.zip</span>
+            </button>
+            <button class="btn-reset" onclick="copyText('compliance-monitor', this)">
+              <svg width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              <span>Copy Slug: compliance-monitor</span>
+            </button>
+          </div>
+
           <!-- 5-Step Visual Stepper -->
           <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; margin-bottom: 2rem;">
             <!-- Step 1 -->
@@ -1684,6 +1700,19 @@ python scripts/export_dashboard_bundle.py
       document.body.appendChild(link);
       link.click();
       document.body.removeChild(link);
+    }
+
+    // Copy to clipboard helper with SVG feedback
+    function copyText(text, btn) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => {
+          const originalHtml = btn.innerHTML;
+          btn.innerHTML = `<svg width="13" height="13" fill="none" stroke="#10b981" stroke-width="2" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg><span style="color: #34d399;">Copied!</span>`;
+          setTimeout(() => { btn.innerHTML = originalHtml; }, 2000);
+        });
+      } else {
+        alert("Copied to clipboard: " + text);
+      }
     }
 
     // Initialize on load
