@@ -441,16 +441,21 @@
       width: 280px;
     }
 
-    /* Footer */
-    footer {
-      border-top: 1px solid var(--border-color);
-      background: var(--bg-surface);
-      padding: 1.25rem 2rem;
-      font-size: 0.8rem;
-      color: var(--text-muted);
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
+    /* Print Media Styles */
+    @media print {
+      body { background: #fff !important; color: #111 !important; }
+      header { background: #fff !important; color: #111 !important; border-bottom: 2px solid #333 !important; }
+      .brand-title { color: #111 !important; }
+      .header-meta strong { color: #111 !important; }
+      .badge-client { border: 1px solid #333 !important; color: #111 !important; }
+      .filter-bar, .tabs-nav, .table-search-bar, footer { display: none !important; }
+      .kpi-card { background: #f9fafb !important; border: 1px solid #ddd !important; color: #111 !important; }
+      .kpi-value { color: #111 !important; }
+      .chart-card { background: #fff !important; border: 1px solid #ddd !important; page-break-inside: avoid; }
+      .chart-title { color: #111 !important; }
+      .data-table th { background: #f3f4f6 !important; color: #111 !important; }
+      .data-table td { color: #222 !important; border-color: #eee !important; }
+      .tab-pane { display: block !important; page-break-after: always; }
     }
   </style>
 </head>
@@ -483,6 +488,8 @@
         <div class="filter-actions">
           <span id="filteredCountBadge" style="font-size: 0.8rem; color: var(--text-muted); font-weight: 500;">Showing 92 of 92 FO-Days</span>
           <button class="btn-reset" id="resetFiltersBtn" onclick="resetFilters()">Reset All Filters</button>
+          <button class="btn-reset" style="border-color: rgba(59, 130, 246, 0.4); color: #93c5fd;" onclick="exportFilteredCSV()">📥 Export CSV</button>
+          <button class="btn-reset" style="border-color: rgba(16, 185, 129, 0.4); color: #6ee7b7;" onclick="window.print()">🖨️ Print Report</button>
         </div>
       </div>
       <div class="filter-grid">
@@ -536,6 +543,9 @@
       </button>
       <button class="tab-btn" onclick="switchTab('tab-initiatives')">
         🎯 Tab 4 — Initiative Execution
+      </button>
+      <button class="tab-btn" onclick="switchTab('tab-superset')">
+        🖥️ Tab 5 — Superset Architecture & Deployment
       </button>
     </div>
 
@@ -786,6 +796,139 @@
         </div>
         <div class="chart-canvas-wrapper" style="min-height: 320px;">
           <canvas id="chartDailyInitiativeTrend"></canvas>
+        </div>
+      </div>
+    </div>
+
+    <!-- TAB 5: SUPERSET ARCHITECTURE & DEPLOYMENT -->
+    <div id="tab-superset" class="tab-pane">
+      <div class="kpi-grid">
+        <div class="kpi-card">
+          <div class="kpi-label">Superset Version</div>
+          <div class="kpi-value">v4.0.0+</div>
+          <div class="kpi-subtext">Enterprise Production Build</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Configured Charts</div>
+          <div class="kpi-value">17 Slices</div>
+          <div class="kpi-subtext">Across 4 Functional Tabs</div>
+        </div>
+        <div class="kpi-card good">
+          <div class="kpi-label">Export Bundle</div>
+          <div class="kpi-value">ZIP Ready</div>
+          <div class="kpi-subtext">superset/dashboard_export.zip</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Backend Database</div>
+          <div class="kpi-value">PostgreSQL / SQLite</div>
+          <div class="kpi-subtext">compliance_events & v_fo_day_compliance</div>
+        </div>
+      </div>
+
+      <!-- Architecture Pipeline Card -->
+      <div class="chart-card" style="margin-bottom: 1.75rem;">
+        <div class="chart-card-header">
+          <div>
+            <div class="chart-title">Data Pipeline & Analytics Architecture</div>
+            <div class="chart-desc">End-to-end data flow from raw Mattermost exports to Superset analytics</div>
+          </div>
+        </div>
+        <div style="padding: 1.5rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.25rem;">
+          <div style="background: var(--bg-elevated); padding: 1.25rem; border-radius: var(--radius-md); border-left: 4px solid var(--accent-primary);">
+            <h4 style="color: #93c5fd; margin-bottom: 0.5rem; font-size: 1rem;">1. Ingestion & Raw Staging</h4>
+            <p style="color: var(--text-muted); font-size: 0.85rem; line-height: 1.6;">
+              Ingests <code>data/raw/compliance_events_raw.csv</code> (563 rows, pipe-delimited, UTF-8 BOM). Handles irregular quoting, CRLF line endings, and protects raw immutable source.
+            </p>
+          </div>
+          <div style="background: var(--bg-elevated); padding: 1.25rem; border-radius: var(--radius-md); border-left: 4px solid #10b981;">
+            <h4 style="color: #6ee7b7; margin-bottom: 0.5rem; font-size: 1rem;">2. ETL & SOP Rule Engine</h4>
+            <p style="color: var(--text-muted); font-size: 0.85rem; line-height: 1.6;">
+              Normalizes names (8 spellings &rarr; 6 canonical FOs), parses timestamps, detects 39 missed EOD placeholders, applies Decision D1 Option B rules (R1, R2, R3).
+            </p>
+          </div>
+          <div style="background: var(--bg-elevated); padding: 1.25rem; border-radius: var(--radius-md); border-left: 4px solid #f59e0b;">
+            <h4 style="color: #fcd34d; margin-bottom: 0.5rem; font-size: 1rem;">3. Analytical Views & Aggregation</h4>
+            <p style="color: var(--text-muted); font-size: 0.85rem; line-height: 1.6;">
+              Constructs <code>v_fo_day_compliance</code> (92 FO-days grain: 53 Compliant, 39 Non-compliant) and <code>v_fo_miss_streak</code> window function for persistent non-compliance watchlist.
+            </p>
+          </div>
+          <div style="background: var(--bg-elevated); padding: 1.25rem; border-radius: var(--radius-md); border-left: 4px solid #a855f7;">
+            <h4 style="color: #d8b4fe; margin-bottom: 0.5rem; font-size: 1rem;">4. Apache Superset Dashboard</h4>
+            <p style="color: var(--text-muted); font-size: 0.85rem; line-height: 1.6;">
+              17 production charts organized into 4 Biz Ops tabs with native date/pod/FO cross-filters and unified metric semantic layer.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Superset Charts Inventory -->
+      <div class="chart-card" style="margin-bottom: 1.75rem;">
+        <div class="chart-card-header">
+          <div>
+            <div class="chart-title">Superset Slices Inventory (17 Charts)</div>
+            <div class="chart-desc">All production charts configured in Superset dashboard <code>compliance-monitor</code></div>
+          </div>
+        </div>
+        <div class="table-container">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Slice ID</th>
+                <th>Chart Title</th>
+                <th>Viz Type</th>
+                <th>Tab Location</th>
+                <th>Datasource Grain</th>
+                <th>Biz Ops Metric / Focus</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>1</td><td>Overall Compliance Rate</td><td>big_number_total</td><td>Tab 1 - Overview</td><td>FO-day (92 rows)</td><td>Compliance % (57.6%)</td></tr>
+              <tr><td>2</td><td>Compliant FO-Days</td><td>big_number_total</td><td>Tab 1 - Overview</td><td>FO-day (92 rows)</td><td>53 compliant days</td></tr>
+              <tr><td>3</td><td>Non-compliant FO-Days</td><td>big_number_total</td><td>Tab 1 - Overview</td><td>FO-day (92 rows)</td><td>39 non-compliant days</td></tr>
+              <tr><td>4</td><td>Compliance vs Non-compliance</td><td>pie</td><td>Tab 1 - Overview</td><td>FO-day (92 rows)</td><td>Compliant vs Non-compliant ratio</td></tr>
+              <tr><td>5</td><td>Daily Compliance Trend</td><td>echarts_timeseries_bar</td><td>Tab 1 - Overview</td><td>FO-day (92 rows)</td><td>Daily Good vs Bad volume</td></tr>
+              <tr><td>6</td><td>Bi-weekly Compliance (SOP §4.1)</td><td>dist_bar</td><td>Tab 1 - Overview</td><td>FO-day (92 rows)</td><td>P1, P2, P3 SOP compliance reviews</td></tr>
+              <tr><td>7</td><td>Compliance Status by Pod</td><td>dist_bar</td><td>Tab 2 - Pods & FOs</td><td>FO-day (92 rows)</td><td>Pod-level compliance benchmark</td></tr>
+              <tr><td>8</td><td>Compliance Status by FO</td><td>dist_bar</td><td>Tab 2 - Pods & FOs</td><td>FO-day (92 rows)</td><td>Individual FO compliance breakdown</td></tr>
+              <tr><td>9</td><td>FO × Date Compliance Heatmap</td><td>heatmap</td><td>Tab 2 - Pods & FOs</td><td>FO-day (92 rows)</td><td>Daily FO attendance matrix</td></tr>
+              <tr><td>10</td><td>FO Performance Scorecard</td><td>table</td><td>Tab 2 - Pods & FOs</td><td>FO-day (92 rows)</td><td>Tabular FO audit & rankings</td></tr>
+              <tr><td>11</td><td>Non-compliance Audit Log</td><td>table</td><td>Tab 3 - Non-compliance</td><td>Initiatives (563 rows)</td><td>Audit log with reason and text</td></tr>
+              <tr><td>12</td><td>Violations by SOP Rule</td><td>dist_bar</td><td>Tab 3 - Non-compliance</td><td>Initiatives (563 rows)</td><td>R1/R2/R3 frequency distribution</td></tr>
+              <tr><td>13</td><td>Watchlist: Persistent Non-Compliance (≥ 2 Days)</td><td>table</td><td>Tab 3 - Non-compliance</td><td>FO-day (92 rows)</td><td>Consecutive missed days escalation</td></tr>
+              <tr><td>14</td><td>Initiative Status by Category</td><td>dist_bar</td><td>Tab 4 - Initiatives</td><td>Real Initiatives (524 rows)</td><td>Operations vs Outreach vs Initiatives</td></tr>
+              <tr><td>15</td><td>Initiative Completion Rate by FO</td><td>dist_bar</td><td>Tab 4 - Initiatives</td><td>Real Initiatives (524 rows)</td><td>Percentage of Done initiatives</td></tr>
+              <tr><td>16</td><td>Daily Initiative Status Trend</td><td>echarts_timeseries_bar</td><td>Tab 4 - Initiatives</td><td>Real Initiatives (524 rows)</td><td>Done / In Progress / Not Done volume</td></tr>
+              <tr><td>17</td><td>Standard CRM/Cadence Coverage</td><td>big_number_total</td><td>Tab 4 - Initiatives</td><td>Real Initiatives (524 rows)</td><td>SOP §3.4.1 mandatory task tracking</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Quick Deployment Runbook -->
+      <div class="chart-card">
+        <div class="chart-card-header">
+          <div>
+            <div class="chart-title">Superset Bundle Import & Deployment Runbook</div>
+            <div class="chart-desc">How to deploy or import this dashboard into any Apache Superset instance</div>
+          </div>
+        </div>
+        <div style="padding: 1.5rem; color: var(--text-muted); font-size: 0.9rem; line-height: 1.7;">
+          <h4 style="color: var(--text-main); margin-bottom: 0.75rem;">Option A: Import via Superset Web UI</h4>
+          <ol style="margin-left: 1.5rem; margin-bottom: 1.5rem;">
+            <li>Log in to your Apache Superset instance (e.g., <code>http://localhost:8088</code>).</li>
+            <li>Navigate to <strong>Dashboards</strong> in the top navigation bar.</li>
+            <li>Click the <strong>⋯ (Options)</strong> menu in the upper right corner and select <strong>Import Dashboards</strong>.</li>
+            <li>Upload <code>superset/dashboard_export.zip</code> from this repository and confirm passwords/database connection.</li>
+            <li>The dashboard <em>"Pod Initiative SOP — Compliance Monitor"</em> and all 17 charts will appear fully linked and configured.</li>
+          </ol>
+
+          <h4 style="color: var(--text-main); margin-bottom: 0.75rem;">Option B: Programmatic Python Builder</h4>
+          <pre style="background: var(--bg-primary); padding: 1rem; border-radius: var(--radius-sm); border: 1px solid var(--border-color); color: #34d399; font-family: 'JetBrains Mono', monospace; font-size: 0.85rem; overflow-x: auto;">
+# Run the automated dashboard builder against local Superset
+$env:SUPERSET_CONFIG_PATH = "superset/superset_config.py"
+python scripts/build_dashboard.py
+python scripts/export_dashboard_bundle.py
+          </pre>
         </div>
       </div>
     </div>
@@ -1416,6 +1559,31 @@
           plugins: { legend: { position: 'bottom', labels: { color: '#9ca3af' } } }
         }
       });
+    }
+
+    // Export currently filtered FO-day records as CSV
+    function exportFilteredCSV() {
+      if (!currentFODays || currentFODays.length === 0) {
+        alert("No filtered data available to export.");
+        return;
+      }
+      const headers = ["report_date", "fo_name", "pod_group", "initiatives_reported", "done", "in_progress", "not_done", "eod_missed", "compliance_status", "violation_category"];
+      const csvRows = [headers.join(",")];
+      currentFODays.forEach(row => {
+        const values = headers.map(h => {
+          const val = row[h] !== undefined && row[h] !== null ? String(row[h]).replace(/"/g, '""') : "";
+          return `"${val}"`;
+        });
+        csvRows.push(values.join(","));
+      });
+      const blob = new Blob([csvRows.join("\n")], { type: "text/csv;charset=utf-8;" });
+      const url = URL.createObjectURL(blob);
+      const link = document.createElement("a");
+      link.setAttribute("href", url);
+      link.setAttribute("download", `springer_compliance_filtered_${new Date().toISOString().slice(0, 10)}.csv`);
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
     }
 
     // Initialize on load
