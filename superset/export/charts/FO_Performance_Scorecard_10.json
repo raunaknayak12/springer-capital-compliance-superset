@@ -1,0 +1,45 @@
+{
+  "version": "1.0.0",
+  "slice_name": "FO Performance Scorecard",
+  "viz_type": "table",
+  "dataset_uuid": "b6f92c91-563d-5748-9191-10549e3125f6",
+  "uuid": "b4684a26-c3b4-59e0-93b2-bb21bac56c43",
+  "description": "",
+  "params": {
+    "groupby": [
+      "fo_name",
+      "pod_group"
+    ],
+    "metrics": [
+      "count",
+      {
+        "label": "Compliant Days",
+        "expressionType": "SQL",
+        "sqlExpression": "SUM(CASE WHEN compliance_status = 'Compliant' THEN 1 ELSE 0 END)"
+      },
+      {
+        "label": "Non-Compliant Days",
+        "expressionType": "SQL",
+        "sqlExpression": "SUM(CASE WHEN compliance_status = 'Non-compliant' THEN 1 ELSE 0 END)"
+      },
+      {
+        "label": "Compliance %",
+        "expressionType": "SQL",
+        "sqlExpression": "ROUND(SUM(CASE WHEN compliance_status = 'Compliant' THEN 1.0 ELSE 0.0 END) / COUNT(*) * 100, 1)"
+      },
+      {
+        "label": "Total Initiatives",
+        "expressionType": "SQL",
+        "sqlExpression": "SUM(initiatives_reported)"
+      },
+      {
+        "label": "Done Rate %",
+        "expressionType": "SQL",
+        "sqlExpression": "ROUND(SUM(done) * 1.0 / MAX(1, SUM(initiatives_reported)) * 100, 1)"
+      }
+    ],
+    "row_limit": 100,
+    "include_search": true,
+    "adhoc_filters": []
+  }
+}

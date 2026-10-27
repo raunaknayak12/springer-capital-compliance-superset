@@ -1,0 +1,32 @@
+{
+  "version": "1.0.0",
+  "slice_name": "Initiative Status by Category",
+  "viz_type": "dist_bar",
+  "dataset_uuid": "ff8fac10-b070-5963-b59b-165a0d8e5662",
+  "uuid": "03bffd5b-7813-5b8b-92bc-e1736e1f2745",
+  "description": "",
+  "params": {
+    "groupby": [
+      "initiative_category"
+    ],
+    "columns": [
+      "initiative_status"
+    ],
+    "metrics": [
+      "count"
+    ],
+    "row_limit": 100,
+    "color_scheme": "supersetColors",
+    "show_legend": true,
+    "adhoc_filters": [
+      {
+        "clause": "WHERE",
+        "comparator": "0",
+        "expressionType": "SIMPLE",
+        "operator": "==",
+        "subject": "is_missed_placeholder",
+        "filterOptionName": "filter_not_placeholder"
+      }
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "version": "1.0.0",
+  "slice_name": "Compliance vs Non-compliance",
+  "viz_type": "pie",
+  "dataset_uuid": "b6f92c91-563d-5748-9191-10549e3125f6",
+  "uuid": "f9f1def4-de12-5d22-b166-50d86cdc1f8f",
+  "description": "",
+  "params": {
+    "groupby": [
+      "compliance_status"
+    ],
+    "metric": "count",
+    "donut": true,
+    "show_labels": true,
+    "label_type": "key_percent",
+    "color_scheme": "supersetColors",
+    "adhoc_filters": []
+  }
+}

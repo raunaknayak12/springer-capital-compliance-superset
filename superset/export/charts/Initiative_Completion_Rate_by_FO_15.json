@@ -1,0 +1,32 @@
+{
+  "version": "1.0.0",
+  "slice_name": "Initiative Completion Rate by FO",
+  "viz_type": "dist_bar",
+  "dataset_uuid": "ff8fac10-b070-5963-b59b-165a0d8e5662",
+  "uuid": "5b76225d-6144-5dfd-a0a0-bc19ec7d19bd",
+  "description": "",
+  "params": {
+    "groupby": [
+      "fo_name"
+    ],
+    "metrics": [
+      {
+        "label": "Completion Rate %",
+        "expressionType": "SQL",
+        "sqlExpression": "ROUND(SUM(CASE WHEN initiative_status = 'Done' THEN 1.0 ELSE 0.0 END) / COUNT(*) * 100, 1)"
+      }
+    ],
+    "row_limit": 100,
+    "color_scheme": "supersetColors",
+    "adhoc_filters": [
+      {
+        "clause": "WHERE",
+        "comparator": "0",
+        "expressionType": "SIMPLE",
+        "operator": "==",
+        "subject": "is_missed_placeholder",
+        "filterOptionName": "filter_not_placeholder_2"
+      }
+    ]
+  }
+}

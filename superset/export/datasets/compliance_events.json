@@ -1,0 +1,178 @@
+{
+  "version": "1.0.0",
+  "table_name": "compliance_events",
+  "sql": null,
+  "database_uuid": "0dc3a83f-4e35-59f2-9add-b49a5058ba9f",
+  "uuid": "ff8fac10-b070-5963-b59b-165a0d8e5662",
+  "columns": [
+    {
+      "column_name": "id",
+      "type": "INTEGER",
+      "is_dttm": false,
+      "filterable": true,
+      "groupby": true
+    },
+    {
+      "column_name": "fo_key",
+      "type": "TEXT",
+      "is_dttm": false,
+      "filterable": true,
+      "groupby": true
+    },
+    {
+      "column_name": "fo_name",
+      "type": "TEXT",
+      "is_dttm": false,
+      "filterable": true,
+      "groupby": true
+    },
+    {
+      "column_name": "role",
+      "type": "TEXT",
+      "is_dttm": false,
+      "filterable": true,
+      "groupby": true
+    },
+    {
+      "column_name": "pod_name",
+      "type": "TEXT",
+      "is_dttm": false,
+      "filterable": true,
+      "groupby": true
+    },
+    {
+      "column_name": "pod_group",
+      "type": "TEXT",
+      "is_dttm": false,
+      "filterable": true,
+      "groupby": true
+    },
+    {
+      "column_name": "mattermost_chat_id",
+      "type": "TEXT",
+      "is_dttm": false,
+      "filterable": true,
+      "groupby": true
+    },
+    {
+      "column_name": "event_ts",
+      "type": "TEXT",
+      "is_dttm": false,
+      "filterable": true,
+      "groupby": true
+    },
+    {
+      "column_name": "report_date",
+      "type": "TEXT",
+      "is_dttm": false,
+      "filterable": true,
+      "groupby": true
+    },
+    {
+      "column_name": "weekday",
+      "type": "TEXT",
+      "is_dttm": false,
+      "filterable": true,
+      "groupby": true
+    },
+    {
+      "column_name": "week_start",
+      "type": "TEXT",
+      "is_dttm": false,
+      "filterable": true,
+      "groupby": true
+    },
+    {
+      "column_name": "biweekly_period",
+      "type": "TEXT",
+      "is_dttm": false,
+      "filterable": true,
+      "groupby": true
+    },
+    {
+      "column_name": "status_submitted",
+      "type": "TEXT",
+      "is_dttm": false,
+      "filterable": true,
+      "groupby": true
+    },
+    {
+      "column_name": "is_missed_placeholder",
+      "type": "INTEGER",
+      "is_dttm": false,
+      "filterable": true,
+      "groupby": true
+    },
+    {
+      "column_name": "initiative",
+      "type": "TEXT",
+      "is_dttm": false,
+      "filterable": true,
+      "groupby": true
+    },
+    {
+      "column_name": "status_symbol",
+      "type": "TEXT",
+      "is_dttm": false,
+      "filterable": true,
+      "groupby": true
+    },
+    {
+      "column_name": "initiative_status",
+      "type": "TEXT",
+      "is_dttm": false,
+      "filterable": true,
+      "groupby": true
+    },
+    {
+      "column_name": "initiative_category",
+      "type": "TEXT",
+      "is_dttm": false,
+      "filterable": true,
+      "groupby": true
+    },
+    {
+      "column_name": "violation_category",
+      "type": "TEXT",
+      "is_dttm": false,
+      "filterable": true,
+      "groupby": true
+    },
+    {
+      "column_name": "compliance_status",
+      "type": "TEXT",
+      "is_dttm": false,
+      "filterable": true,
+      "groupby": true
+    },
+    {
+      "column_name": "rule_violated",
+      "type": "TEXT",
+      "is_dttm": false,
+      "filterable": true,
+      "groupby": true
+    },
+    {
+      "column_name": "non_compliance_reason",
+      "type": "TEXT",
+      "is_dttm": false,
+      "filterable": true,
+      "groupby": true
+    },
+    {
+      "column_name": "non_compliance_description",
+      "type": "TEXT",
+      "is_dttm": false,
+      "filterable": true,
+      "groupby": true
+    }
+  ],
+  "metrics": [
+    {
+      "metric_name": "count",
+      "expression": "COUNT(*)",
+      "metric_type": "count",
+      "description": null
+    }
+  ]
+}

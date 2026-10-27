@@ -1,0 +1,31 @@
+{
+  "version": "1.0.0",
+  "slice_name": "Daily Initiative Status Trend",
+  "viz_type": "echarts_timeseries_bar",
+  "dataset_uuid": "ff8fac10-b070-5963-b59b-165a0d8e5662",
+  "uuid": "36140adf-2398-5884-b14c-9cdd1c5ac2cf",
+  "description": "",
+  "params": {
+    "x_axis": "report_date",
+    "time_grain_sqla": "P1D",
+    "metrics": [
+      "count"
+    ],
+    "groupby": [
+      "initiative_status"
+    ],
+    "stack": "Stack",
+    "show_legend": true,
+    "color_scheme": "supersetColors",
+    "adhoc_filters": [
+      {
+        "clause": "WHERE",
+        "comparator": "0",
+        "expressionType": "SIMPLE",
+        "operator": "==",
+        "subject": "is_missed_placeholder",
+        "filterOptionName": "filter_not_placeholder_3"
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "version": "1.0.0",
+  "database_name": "compliance_db",
+  "sqlalchemy_uri": "sqlite:///C:/Users/Raunak/OneDrive/Desktop/Compliance Report Springer Capital/superset/compliance_data.db",
+  "uuid": "0dc3a83f-4e35-59f2-9add-b49a5058ba9f",
+  "extra": {
+    "metadata_params": {},
+    "engine_params": {},
+    "metadata_cache_timeout": {},
+    "schemas_allowed_for_file_upload": []
+  }
+}

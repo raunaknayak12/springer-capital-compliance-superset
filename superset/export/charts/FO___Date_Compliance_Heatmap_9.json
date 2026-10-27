@@ -1,0 +1,15 @@
+{
+  "version": "1.0.0",
+  "slice_name": "FO \u00d7 Date Compliance Heatmap",
+  "viz_type": "heatmap",
+  "dataset_uuid": "b6f92c91-563d-5748-9191-10549e3125f6",
+  "uuid": "dcef45ad-2655-5d4d-b072-4917b4c5f7c6",
+  "description": "",
+  "params": {
+    "all_columns_x": "report_date",
+    "all_columns_y": "fo_name",
+    "metric": "count",
+    "linear_color_scheme": "superset_seq_1",
+    "adhoc_filters": []
+  }
+}

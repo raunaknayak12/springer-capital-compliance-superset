@@ -1,0 +1,23 @@
+{
+  "version": "1.0.0",
+  "slice_name": "Daily Compliance Trend",
+  "viz_type": "echarts_timeseries_bar",
+  "dataset_uuid": "b6f92c91-563d-5748-9191-10549e3125f6",
+  "uuid": "b0f28c02-e13c-59ee-82df-df5b241ad749",
+  "description": "",
+  "params": {
+    "x_axis": "report_date",
+    "time_grain_sqla": "P1D",
+    "metrics": [
+      "count"
+    ],
+    "groupby": [
+      "compliance_status"
+    ],
+    "order_desc": true,
+    "stack": "Stack",
+    "show_legend": true,
+    "color_scheme": "supersetColors",
+    "adhoc_filters": []
+  }
+}

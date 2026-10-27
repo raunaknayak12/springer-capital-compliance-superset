@@ -1,0 +1,28 @@
+{
+  "version": "1.0.0",
+  "slice_name": "Violations by SOP Rule",
+  "viz_type": "dist_bar",
+  "dataset_uuid": "b6f92c91-563d-5748-9191-10549e3125f6",
+  "uuid": "f9cd720a-ebfc-58be-8d37-05aae159ad8d",
+  "description": "",
+  "params": {
+    "groupby": [
+      "rule_violated"
+    ],
+    "metrics": [
+      "count"
+    ],
+    "row_limit": 100,
+    "color_scheme": "supersetColors",
+    "adhoc_filters": [
+      {
+        "clause": "WHERE",
+        "comparator": "Non-compliant",
+        "expressionType": "SIMPLE",
+        "operator": "==",
+        "subject": "compliance_status",
+        "filterOptionName": "filter_violations_nc"
+      }
+    ]
+  }
+}

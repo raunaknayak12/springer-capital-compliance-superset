@@ -1,0 +1,569 @@
+{
+  "version": "1.0.0",
+  "dashboard_title": "Pod Initiative SOP \u2014 Compliance Monitor",
+  "description": null,
+  "slug": "compliance-monitor",
+  "uuid": "0a63117d-c30e-5ace-a8e3-010e4e6c07d1",
+  "position": {
+    "DASHBOARD_VERSION_KEY": "v2",
+    "ROOT_ID": {
+      "children": [
+        "TABS-main"
+      ],
+      "id": "ROOT_ID",
+      "type": "ROOT"
+    },
+    "TABS-main": {
+      "children": [
+        "TAB-overview",
+        "TAB-pods",
+        "TAB-violations",
+        "TAB-initiatives"
+      ],
+      "id": "TABS-main",
+      "type": "TABS",
+      "parents": [
+        "ROOT_ID"
+      ]
+    },
+    "TAB-overview": {
+      "children": [
+        "ROW-ov-kpis",
+        "ROW-ov-charts",
+        "ROW-ov-trend"
+      ],
+      "id": "TAB-overview",
+      "type": "TAB",
+      "parents": [
+        "ROOT_ID",
+        "TABS-main"
+      ],
+      "meta": {
+        "text": "\ud83d\udcca Compliance Overview"
+      }
+    },
+    "ROW-ov-kpis": {
+      "children": [
+        "CHART-1",
+        "CHART-2",
+        "CHART-3"
+      ],
+      "id": "ROW-ov-kpis",
+      "type": "ROW",
+      "parents": [
+        "ROOT_ID",
+        "TABS-main",
+        "TAB-overview"
+      ],
+      "meta": {
+        "background": "BACKGROUND_TRANSPARENT"
+      }
+    },
+    "ROW-ov-charts": {
+      "children": [
+        "CHART-4",
+        "CHART-6"
+      ],
+      "id": "ROW-ov-charts",
+      "type": "ROW",
+      "parents": [
+        "ROOT_ID",
+        "TABS-main",
+        "TAB-overview"
+      ],
+      "meta": {
+        "background": "BACKGROUND_TRANSPARENT"
+      }
+    },
+    "ROW-ov-trend": {
+      "children": [
+        "CHART-5"
+      ],
+      "id": "ROW-ov-trend",
+      "type": "ROW",
+      "parents": [
+        "ROOT_ID",
+        "TABS-main",
+        "TAB-overview"
+      ],
+      "meta": {
+        "background": "BACKGROUND_TRANSPARENT"
+      }
+    },
+    "TAB-pods": {
+      "children": [
+        "ROW-pd-bars",
+        "ROW-pd-heat",
+        "ROW-pd-score"
+      ],
+      "id": "TAB-pods",
+      "type": "TAB",
+      "parents": [
+        "ROOT_ID",
+        "TABS-main"
+      ],
+      "meta": {
+        "text": "\ud83d\udc65 Pods & FOs"
+      }
+    },
+    "ROW-pd-bars": {
+      "children": [
+        "CHART-7",
+        "CHART-8"
+      ],
+      "id": "ROW-pd-bars",
+      "type": "ROW",
+      "parents": [
+        "ROOT_ID",
+        "TABS-main",
+        "TAB-pods"
+      ]
+    },
+    "ROW-pd-heat": {
+      "children": [
+        "CHART-9"
+      ],
+      "id": "ROW-pd-heat",
+      "type": "ROW",
+      "parents": [
+        "ROOT_ID",
+        "TABS-main",
+        "TAB-pods"
+      ]
+    },
+    "ROW-pd-score": {
+      "children": [
+        "CHART-10"
+      ],
+      "id": "ROW-pd-score",
+      "type": "ROW",
+      "parents": [
+        "ROOT_ID",
+        "TABS-main",
+        "TAB-pods"
+      ]
+    },
+    "TAB-violations": {
+      "children": [
+        "ROW-nc-top",
+        "ROW-nc-audit"
+      ],
+      "id": "TAB-violations",
+      "type": "TAB",
+      "parents": [
+        "ROOT_ID",
+        "TABS-main"
+      ],
+      "meta": {
+        "text": "\u26a0\ufe0f Non-compliance Detail"
+      }
+    },
+    "ROW-nc-top": {
+      "children": [
+        "CHART-12",
+        "CHART-13"
+      ],
+      "id": "ROW-nc-top",
+      "type": "ROW",
+      "parents": [
+        "ROOT_ID",
+        "TABS-main",
+        "TAB-violations"
+      ]
+    },
+    "ROW-nc-audit": {
+      "children": [
+        "CHART-11"
+      ],
+      "id": "ROW-nc-audit",
+      "type": "ROW",
+      "parents": [
+        "ROOT_ID",
+        "TABS-main",
+        "TAB-violations"
+      ]
+    },
+    "TAB-initiatives": {
+      "children": [
+        "ROW-in-kpis",
+        "ROW-in-charts",
+        "ROW-in-trend"
+      ],
+      "id": "TAB-initiatives",
+      "type": "TAB",
+      "parents": [
+        "ROOT_ID",
+        "TABS-main"
+      ],
+      "meta": {
+        "text": "\ud83c\udfaf Initiative Execution"
+      }
+    },
+    "ROW-in-kpis": {
+      "children": [
+        "CHART-17"
+      ],
+      "id": "ROW-in-kpis",
+      "type": "ROW",
+      "parents": [
+        "ROOT_ID",
+        "TABS-main",
+        "TAB-initiatives"
+      ]
+    },
+    "ROW-in-charts": {
+      "children": [
+        "CHART-14",
+        "CHART-15"
+      ],
+      "id": "ROW-in-charts",
+      "type": "ROW",
+      "parents": [
+        "ROOT_ID",
+        "TABS-main",
+        "TAB-initiatives"
+      ]
+    },
+    "ROW-in-trend": {
+      "children": [
+        "CHART-16"
+      ],
+      "id": "ROW-in-trend",
+      "type": "ROW",
+      "parents": [
+        "ROOT_ID",
+        "TABS-main",
+        "TAB-initiatives"
+      ]
+    },
+    "CHART-1": {
+      "children": [],
+      "id": "CHART-1",
+      "type": "CHART",
+      "meta": {
+        "chartId": 1,
+        "width": 4,
+        "height": 30,
+        "sliceName": "Overall Compliance Rate"
+      }
+    },
+    "CHART-2": {
+      "children": [],
+      "id": "CHART-2",
+      "type": "CHART",
+      "meta": {
+        "chartId": 2,
+        "width": 4,
+        "height": 30,
+        "sliceName": "Compliant FO-Days"
+      }
+    },
+    "CHART-3": {
+      "children": [],
+      "id": "CHART-3",
+      "type": "CHART",
+      "meta": {
+        "chartId": 3,
+        "width": 4,
+        "height": 30,
+        "sliceName": "Non-compliant FO-Days"
+      }
+    },
+    "CHART-4": {
+      "children": [],
+      "id": "CHART-4",
+      "type": "CHART",
+      "meta": {
+        "chartId": 4,
+        "width": 6,
+        "height": 50,
+        "sliceName": "Compliance vs Non-compliance"
+      }
+    },
+    "CHART-5": {
+      "children": [],
+      "id": "CHART-5",
+      "type": "CHART",
+      "meta": {
+        "chartId": 5,
+        "width": 12,
+        "height": 50,
+        "sliceName": "Daily Compliance Trend"
+      }
+    },
+    "CHART-6": {
+      "children": [],
+      "id": "CHART-6",
+      "type": "CHART",
+      "meta": {
+        "chartId": 6,
+        "width": 6,
+        "height": 50,
+        "sliceName": "Bi-weekly Compliance (SOP \u00a74.1)"
+      }
+    },
+    "CHART-7": {
+      "children": [],
+      "id": "CHART-7",
+      "type": "CHART",
+      "meta": {
+        "chartId": 7,
+        "width": 6,
+        "height": 50,
+        "sliceName": "Compliance Status by Pod"
+      }
+    },
+    "CHART-8": {
+      "children": [],
+      "id": "CHART-8",
+      "type": "CHART",
+      "meta": {
+        "chartId": 8,
+        "width": 6,
+        "height": 50,
+        "sliceName": "Compliance Status by FO"
+      }
+    },
+    "CHART-9": {
+      "children": [],
+      "id": "CHART-9",
+      "type": "CHART",
+      "meta": {
+        "chartId": 9,
+        "width": 12,
+        "height": 50,
+        "sliceName": "FO \u00d7 Date Compliance Heatmap"
+      }
+    },
+    "CHART-10": {
+      "children": [],
+      "id": "CHART-10",
+      "type": "CHART",
+      "meta": {
+        "chartId": 10,
+        "width": 12,
+        "height": 50,
+        "sliceName": "FO Performance Scorecard"
+      }
+    },
+    "CHART-11": {
+      "children": [],
+      "id": "CHART-11",
+      "type": "CHART",
+      "meta": {
+        "chartId": 11,
+        "width": 12,
+        "height": 50,
+        "sliceName": "Non-compliance Audit Log"
+      }
+    },
+    "CHART-12": {
+      "children": [],
+      "id": "CHART-12",
+      "type": "CHART",
+      "meta": {
+        "chartId": 12,
+        "width": 6,
+        "height": 50,
+        "sliceName": "Violations by SOP Rule"
+      }
+    },
+    "CHART-13": {
+      "children": [],
+      "id": "CHART-13",
+      "type": "CHART",
+      "meta": {
+        "chartId": 13,
+        "width": 6,
+        "height": 50,
+        "sliceName": "Watchlist: Persistent Non-Compliance (\u2265 2 Days)"
+      }
+    },
+    "CHART-14": {
+      "children": [],
+      "id": "CHART-14",
+      "type": "CHART",
+      "meta": {
+        "chartId": 14,
+        "width": 6,
+        "height": 50,
+        "sliceName": "Initiative Status by Category"
+      }
+    },
+    "CHART-15": {
+      "children": [],
+      "id": "CHART-15",
+      "type": "CHART",
+      "meta": {
+        "chartId": 15,
+        "width": 6,
+        "height": 50,
+        "sliceName": "Initiative Completion Rate by FO"
+      }
+    },
+    "CHART-16": {
+      "children": [],
+      "id": "CHART-16",
+      "type": "CHART",
+      "meta": {
+        "chartId": 16,
+        "width": 12,
+        "height": 50,
+        "sliceName": "Daily Initiative Status Trend"
+      }
+    },
+    "CHART-17": {
+      "children": [],
+      "id": "CHART-17",
+      "type": "CHART",
+      "meta": {
+        "chartId": 17,
+        "width": 4,
+        "height": 30,
+        "sliceName": "Standard CRM/Cadence Coverage"
+      }
+    }
+  },
+  "metadata": {
+    "timed_refresh_immune_slices": [],
+    "expanded_slices": {},
+    "refresh_frequency": 0,
+    "default_filters": "{}",
+    "color_scheme": "supersetColors",
+    "label_colors": {
+      "Compliant": "#10b981",
+      "Non-compliant": "#ef4444",
+      "Good": "#10b981",
+      "Bad": "#ef4444",
+      "Done": "#10b981",
+      "In Progress": "#f59e0b",
+      "Not Done": "#ef4444"
+    },
+    "cross_filters_enabled": true,
+    "native_filter_configuration": [
+      {
+        "id": "FILTER-pod",
+        "name": "Pod Group",
+        "filterType": "filter_select",
+        "targets": [
+          {
+            "column": {
+              "name": "pod_group"
+            },
+            "datasetId": 2
+          }
+        ],
+        "defaultDataMask": {
+          "filterState": {}
+        },
+        "controlValues": {
+          "enableEmptyFilter": false,
+          "multiSelect": true
+        },
+        "scope": {
+          "rootPath": [
+            "ROOT_ID"
+          ],
+          "excluded": []
+        }
+      },
+      {
+        "id": "FILTER-fo",
+        "name": "Financial Outreach (FO)",
+        "filterType": "filter_select",
+        "targets": [
+          {
+            "column": {
+              "name": "fo_name"
+            },
+            "datasetId": 2
+          }
+        ],
+        "defaultDataMask": {
+          "filterState": {}
+        },
+        "controlValues": {
+          "enableEmptyFilter": false,
+          "multiSelect": true
+        },
+        "scope": {
+          "rootPath": [
+            "ROOT_ID"
+          ],
+          "excluded": []
+        }
+      },
+      {
+        "id": "FILTER-status",
+        "name": "Compliance Status",
+        "filterType": "filter_select",
+        "targets": [
+          {
+            "column": {
+              "name": "compliance_status"
+            },
+            "datasetId": 2
+          }
+        ],
+        "defaultDataMask": {
+          "filterState": {}
+        },
+        "controlValues": {
+          "enableEmptyFilter": false,
+          "multiSelect": true
+        },
+        "scope": {
+          "rootPath": [
+            "ROOT_ID"
+          ],
+          "excluded": []
+        }
+      },
+      {
+        "id": "FILTER-period",
+        "name": "Bi-weekly Period",
+        "filterType": "filter_select",
+        "targets": [
+          {
+            "column": {
+              "name": "biweekly_period"
+            },
+            "datasetId": 2
+          }
+        ],
+        "defaultDataMask": {
+          "filterState": {}
+        },
+        "controlValues": {
+          "enableEmptyFilter": false,
+          "multiSelect": true
+        },
+        "scope": {
+          "rootPath": [
+            "ROOT_ID"
+          ],
+          "excluded": []
+        }
+      },
+      {
+        "id": "FILTER-date",
+        "name": "Report Date",
+        "filterType": "filter_time",
+        "targets": [
+          {
+            "datasetId": 2
+          }
+        ],
+        "defaultDataMask": {
+          "filterState": {}
+        },
+        "scope": {
+          "rootPath": [
+            "ROOT_ID"
+          ],
+          "excluded": []
+        }
+      }
+    ]
+  }
+}

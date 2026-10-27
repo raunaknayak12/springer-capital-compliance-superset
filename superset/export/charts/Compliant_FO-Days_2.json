@@ -1,0 +1,20 @@
+{
+  "version": "1.0.0",
+  "slice_name": "Compliant FO-Days",
+  "viz_type": "big_number_total",
+  "dataset_uuid": "b6f92c91-563d-5748-9191-10549e3125f6",
+  "uuid": "c158028d-abc9-5833-acfb-9ecbb621c3c6",
+  "description": "",
+  "params": {
+    "metric": {
+      "label": "Compliant Days",
+      "expressionType": "SIMPLE",
+      "aggregate": "MAX",
+      "column": null,
+      "sqlExpression": "SUM(CASE WHEN compliance_status = 'Compliant' THEN 1 ELSE 0 END)"
+    },
+    "adhoc_filters": [],
+    "header_font_size": 0.4,
+    "subheader_font_size": 0.15
+  }
+}
