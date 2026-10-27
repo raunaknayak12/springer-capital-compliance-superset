@@ -17,6 +17,15 @@ docker/.env-local
 *.key
 *.pem
 credentials.json
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Root scratch / upload duplicates (canonical copies in data/raw/ and docs/)
+/Pod Initiative SOP- v2.docx
+/a7e390b0-de1b-49d9-a08a-45aefb87312f 1.csv
+*.tmp
+*.log
 
 # IDE & OS
 .vscode/
