@@ -14,12 +14,12 @@ This compliance audit evaluates operational adherence to the **Pod Initiative SO
 
 | Metric | Measured Value | Target Standard | Status |
 |---|---|---|---|
-| **Overall FO-Day Compliance Rate** | **57.6%** (53 of 92 Days) | 100.0% | 🚨 Critical Deficit |
-| **Total Non-Compliant FO-Days** | **39 Days** | 0 Days | 🚨 High Risk |
-| **Initiative Execution Completion Rate** | **80.2%** (420 of 524 Done) | ≥ 80.0% | ✅ Target Met |
-| **In Progress Initiatives** | **9.2%** (48 of 524) | Informational | ⚠️ Monitor |
-| **Not Done Initiatives** | **10.7%** (56 of 524) | ≤ 10.0% | ⚠️ Near SLA Limit |
-| **Standard CRM/Cadence Tasks Logged** | **51 Tasks** (SOP §3.4.1) | Mandatory Daily | ⚠️ Syntax Inconsistent |
+| **Overall FO-Day Compliance Rate** | **57.6%** (53 of 92 Days) | 100.0% | [CRITICAL DEFICIT] |
+| **Total Non-Compliant FO-Days** | **39 Days** | 0 Days | [HIGH RISK] |
+| **Initiative Execution Completion Rate** | **80.2%** (420 of 524 Done) | ≥ 80.0% | [TARGET MET] |
+| **In Progress Initiatives** | **9.2%** (48 of 524) | Informational | [MONITOR] |
+| **Not Done Initiatives** | **10.7%** (56 of 524) | ≤ 10.0% | [NEAR SLA LIMIT] |
+| **Standard CRM/Cadence Tasks Logged** | **51 Tasks** (SOP §3.4.1) | Mandatory Daily | [SYNTAX INCONSISTENT] |
 
 ### Key Executive Finding: The "Reporting Gap" Paradox
 There is a profound divergence between **work execution** and **SOP compliance reporting**:
@@ -69,7 +69,7 @@ Under Decision D1 (Option B — Testable SOP Standards), four core compliance ru
 |---|---|---|---|---|
 | **Rule R1** | EOD Status Update posted daily (§3.5-4, §5.5) | `status_submitted == 'Submitted'` | **39 Violations** | FOs failing to post in Mattermost Activity Chat prior to EOD cutoff. |
 | **Rule R2** | ≥ 2 initiatives assigned & reported (§3.5-1) | `COUNT(real initiatives) >= 2` | **0 Violations** | When submitted, FOs averaged **9.89 initiatives/day**, well exceeding the minimum of 2. |
-| **Rule R3** | Every initiative has ✅/❌/🟨 appended (§3.5-4) | `status_symbol IS NOT NULL` | **0 Violations** | 100% of submitted initiatives carried valid status emojis. |
+| **Rule R3** | Every initiative has valid status symbol appended (§3.5-4) | `status_symbol IS NOT NULL` | **0 Violations** | 100% of submitted initiatives carried valid status symbols. |
 | **Rule R4** | Standard CRM task updated daily (§3.4.1) | Text match on `"CRM/Cadence"` | Informational (51 tasks) | CRM tasks are reported under varied titles ("CRM hygiene", "Cadence review"). Needs syntax standardization. |
 
 ---
@@ -80,12 +80,12 @@ To protect operational continuity, Biz Ops tracks specialists with **≥ 2 conse
 
 | FO Specialist | Pod Assignment | Scheduled Days | Compliant | Non-Compliant | Compliance Rate | Max Miss Streak | Watchlist Status |
 |---|---|---|---|---|---|---|---|
-| **Faith Benjamin** | Bhushan's Internal Pod | 19 | 19 | 0 | **100.0%** | 0 Days | 🟢 Compliant Exemplar |
-| **Avani** | Bhushan's Internal Pod | 1 | 1 | 0 | **100.0%** | 0 Days | 🟢 Single-Day Shift |
-| **Mateen Hussain** | Bhushan's Internal Pod | 21 | 19 | 2 | **90.5%** | 1 Day | 🟢 Standard / Normal |
-| **Rahul Sinha** | Bhushan's POD | 19 | 14 | 5 | **73.7%** | 3 Days | 🟡 Watchlist (3-Day Streak) |
-| **Alyssa Jayanti** | Alisa Outreach Activity\* | 16 | 0 | 16 | **0.0%** | 9 Days | 🔴 Critical Escalation |
-| **Vicky Nandakumar** | Alisa Outreach Activity\* | 16 | 0 | 16 | **0.0%** | 9 Days | 🔴 Critical Escalation |
+| **Faith Benjamin** | Bhushan's Internal Pod | 19 | 19 | 0 | **100.0%** | 0 Days | [COMPLIANT - EXEMPLAR] |
+| **Avani** | Bhushan's Internal Pod | 19 | 1 | 0 | **100.0%** | 0 Days | [COMPLIANT - SINGLE SHIFT] |
+| **Mateen Hussain** | Bhushan's Internal Pod | 21 | 19 | 2 | **90.5%** | 1 Day | [COMPLIANT - STANDARD] |
+| **Rahul Sinha** | Bhushan's POD | 19 | 14 | 5 | **73.7%** | 3 Days | [WATCHLIST - 3-DAY STREAK] |
+| **Alyssa Jayanti** | Alisa Outreach Activity\* | 16 | 0 | 16 | **0.0%** | 9 Days | [CRITICAL - ESCALATION] |
+| **Vicky Nandakumar** | Alisa Outreach Activity\* | 16 | 0 | 16 | **0.0%** | 9 Days | [CRITICAL - ESCALATION] |
 
 ---
 

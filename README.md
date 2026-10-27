@@ -26,7 +26,7 @@ This platform ingests raw communication logs, applies automated compliance rules
 *Audit Window: 28 August 2026 – 28 September 2026 (22 Business Days)*
 
 - **Overall FO-Day Compliance Rate**: **57.6%** (53 Compliant FO-days, 39 Non-compliant FO-days).
-- **Execution Completion Rate**: **80.2%** of submitted tasks are marked Done (420 ✅, 48 🟨, 56 ❌).
+- **Execution Completion Rate**: **80.2%** of submitted tasks are marked Done (420 Done, 48 In Progress, 56 Not Done).
 - **Root Cause of Non-Compliance**: **100% of non-compliant days** are caused by **missed EOD status updates (Rule R1)**.
 - **Pod Performance Disparity**:
   - `Bhushan's Internal Pod`: **87.5% compliance** (35/40 days compliant).
@@ -80,7 +80,7 @@ Compliance is evaluated at two distinct grains:
 ### SOP Testable Rules:
 - **Rule R1 (EOD Status Submitted)**: FO must submit an update by EOD. If missed, row is flagged as placeholder and marked Non-compliant (**39 Violations**).
 - **Rule R2 (≥ 2 Initiatives Assigned)**: When submitted, count of initiatives must be &ge; 2 (**0 Violations**, average is 9.89).
-- **Rule R3 (Status Symbol Present)**: Every initiative must have ✅, ❌, or 🟨 (**0 Violations**).
+- **Rule R3 (Status Symbol Present)**: Every initiative must have a valid completion symbol (Done, In Progress, Not Done) appended (**0 Violations**).
 - **Rule R4 (CRM/Cadence Task Coverage)**: Informational metric tracking daily CRM maintenance under Operations (§3.4.1) (**51 tasks logged**).
 
 ---
@@ -159,11 +159,18 @@ Run the zero-dependency test suite:
 python -m unittest tests/test_compliance_engine.py -v
 ```
 
-### Option 3: Import into Existing Apache Superset
-1. Open your Superset web interface (e.g., `http://localhost:8088`).
-2. Go to **Dashboards** &rarr; click **⋯ (Options)** in upper right &rarr; **Import Dashboards**.
-3. Select `superset/dashboard_export.zip`.
-4. Superset will automatically register the database, datasets, 17 charts, and 4-tab dashboard with native filters.
+### Option 3: Import into Existing Apache Superset (5-Step Official Procedure)
+Full visual walkthrough available in [docs/SUPERSET_IMPORT_GUIDE.md](docs/SUPERSET_IMPORT_GUIDE.md):
+1. **Log in to your Apache Superset instance** (e.g., `http://localhost:8088`).
+2. **Navigate to Dashboards** in the top navigation bar.
+3. **Click the ⋯ (Options) menu** in the upper right corner and select **Import Dashboards**.
+4. **Upload `superset/dashboard_export.zip`** from this repository and confirm passwords/database connection.
+5. **The dashboard "Pod Initiative SOP — Compliance Monitor"** and all 17 charts will appear fully linked and configured.
+
+Alternatively, execute the automated Python API import:
+```bash
+python scripts/import_dashboard_api.py
+```
 
 ---
 
