@@ -789,7 +789,7 @@
           <div class="chart-card-header">
             <div>
               <div class="chart-title">Initiative Completion Rate by FO Staff</div>
-              <div class="chart-desc">Percentage of submitted initiatives marked as Done (✅)</div>
+              <div class="chart-desc">Percentage of submitted initiatives marked as Done (SLA Compliance)</div>
             </div>
           </div>
           <div class="chart-canvas-wrapper">
@@ -1315,9 +1315,9 @@ python scripts/export_dashboard_bundle.py
           if (!record) {
             html += `<div class="heatmap-cell empty" title="${fo} on ${date}: No record">-</div>`;
           } else if (record.compliance_status === 'Compliant') {
-            html += `<div class="heatmap-cell good" title="${fo} on ${date}: Compliant (${record.initiatives_reported} initiatives)">✅</div>`;
+            html += `<div class="heatmap-cell good" title="${fo} on ${date}: Compliant (${record.initiatives_reported} initiatives)"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div>`;
           } else {
-            html += `<div class="heatmap-cell bad" title="${fo} on ${date}: Non-compliant (${record.rule_violated})">❌</div>`;
+            html += `<div class="heatmap-cell bad" title="${fo} on ${date}: Non-compliant (${record.rule_violated})"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#ef4444" stroke-width="3"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></div>`;
           }
         });
       });
@@ -1488,9 +1488,9 @@ python scripts/export_dashboard_bundle.py
         data: {
           labels: categories,
           datasets: [
-            { label: 'Done (✅)', data: doneData, backgroundColor: '#10b981' },
-            { label: 'In Progress (🟨)', data: inProgData, backgroundColor: '#f59e0b' },
-            { label: 'Not Done (❌)', data: notDoneData, backgroundColor: '#ef4444' }
+            { label: 'Done', data: doneData, backgroundColor: '#10b981' },
+            { label: 'In Progress', data: inProgData, backgroundColor: '#f59e0b' },
+            { label: 'Not Done', data: notDoneData, backgroundColor: '#ef4444' }
           ]
         },
         options: {
@@ -1555,9 +1555,9 @@ python scripts/export_dashboard_bundle.py
         data: {
           labels: dates.map(d => d.substring(5)),
           datasets: [
-            { label: 'Done (✅)', data: doneData, backgroundColor: '#10b981' },
-            { label: 'In Progress (🟨)', data: inProgData, backgroundColor: '#f59e0b' },
-            { label: 'Not Done (❌)', data: notDoneData, backgroundColor: '#ef4444' }
+            { label: 'Done', data: doneData, backgroundColor: '#10b981' },
+            { label: 'In Progress', data: inProgData, backgroundColor: '#f59e0b' },
+            { label: 'Not Done', data: notDoneData, backgroundColor: '#ef4444' }
           ]
         },
         options: {
