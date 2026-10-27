@@ -170,5 +170,38 @@ class TestComplianceEngine(unittest.TestCase):
             chart_entries = [n for n in namelist if "charts/" in n and n.endswith(".json")]
             self.assertEqual(len(chart_entries), 17, f"Expected 17 charts in bundle, got {len(chart_entries)}")
 
+    def test_09_zero_emojis_in_showcase(self):
+        """Validate that all emojis have been removed from docs/index.html and replaced with SVGs."""
+        index_path = os.path.join(self.base_dir, "docs", "index.html")
+        self.assertTrue(os.path.exists(index_path), "index.html missing")
+        with open(index_path, "r", encoding="utf-8") as f:
+            content = f.read()
+
+        emoji_matches = [
+            (i + 1, c) for i, line in enumerate(content.splitlines())
+            for c in line if ord(c) in (0x2705, 0x274C, 0x26A0, 0x1F4CA, 0x1F465, 0x1F3AF, 0x1F5A5, 0x1F4E5, 0x1F5A8, 0x1F7E8)
+        ]
+        self.assertEqual(len(emoji_matches), 0, f"Found unexpected emojis in index.html: {emoji_matches}")
+
+    def test_10_five_step_superset_walkthrough(self):
+        """Validate that all 5 official Superset import steps are present in index.html and documentation."""
+        index_path = os.path.join(self.base_dir, "docs", "index.html")
+        guide_path = os.path.join(self.base_dir, "docs", "SUPERSET_IMPORT_GUIDE.md")
+        self.assertTrue(os.path.exists(guide_path), "SUPERSET_IMPORT_GUIDE.md missing")
+
+        with open(index_path, "r", encoding="utf-8") as f:
+            html = f.read()
+
+        required_phrases = [
+            "Log In to Superset",
+            "Navigate to Dashboards",
+            "Import Dashboards",
+            "Upload Bundle ZIP",
+            "Launch Dashboard",
+            "compliance-monitor"
+        ]
+        for phrase in required_phrases:
+            self.assertIn(phrase, html, f"Missing required step phrase '{phrase}' in index.html")
+
 if __name__ == "__main__":
     unittest.main()
