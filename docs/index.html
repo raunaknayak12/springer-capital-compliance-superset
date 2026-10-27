@@ -915,31 +915,120 @@
         </div>
       </div>
 
-      <!-- Quick Deployment Runbook -->
+      <!-- 5-Step Superset Bundle Import & Deployment Walkthrough -->
       <div class="chart-card">
         <div class="chart-card-header">
           <div>
-            <div class="chart-title">Superset Bundle Import & Deployment Runbook</div>
-            <div class="chart-desc">How to deploy or import this dashboard into any Apache Superset instance</div>
+            <div class="chart-title">5-Step Superset Dashboard Import Walkthrough</div>
+            <div class="chart-desc">Official procedure to deploy the compliance analytics suite into any Apache Superset instance</div>
           </div>
+          <span style="font-size: 0.75rem; background: rgba(16, 185, 129, 0.15); color: #34d399; border: 1px solid rgba(16, 185, 129, 0.3); padding: 0.25rem 0.6rem; border-radius: 9999px; font-weight: 600;">Standard Runbook</span>
         </div>
-        <div style="padding: 1.5rem; color: var(--text-muted); font-size: 0.9rem; line-height: 1.7;">
-          <h4 style="color: var(--text-main); margin-bottom: 0.75rem;">Option A: Import via Superset Web UI</h4>
-          <ol style="margin-left: 1.5rem; margin-bottom: 1.5rem;">
-            <li>Log in to your Apache Superset instance (e.g., <code>http://localhost:8088</code>).</li>
-            <li>Navigate to <strong>Dashboards</strong> in the top navigation bar.</li>
-            <li>Click the <strong>⋯ (Options)</strong> menu in the upper right corner and select <strong>Import Dashboards</strong>.</li>
-            <li>Upload <code>superset/dashboard_export.zip</code> from this repository and confirm passwords/database connection.</li>
-            <li>The dashboard <em>"Pod Initiative SOP — Compliance Monitor"</em> and all 17 charts will appear fully linked and configured.</li>
-          </ol>
+        
+        <div style="padding: 1.5rem;">
+          <!-- 5-Step Visual Stepper -->
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; margin-bottom: 2rem;">
+            <!-- Step 1 -->
+            <div style="background: var(--bg-elevated); border: 1px solid var(--border-color); border-radius: var(--radius-md); padding: 1.25rem; display: flex; flex-direction: column; justify-content: space-between;">
+              <div>
+                <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 0.75rem;">
+                  <span style="font-size: 0.75rem; font-weight: 700; color: #60a5fa; text-transform: uppercase; letter-spacing: 0.05em;">Step 1</span>
+                  <div style="width: 32px; height: 32px; border-radius: 8px; background: rgba(59, 130, 246, 0.15); display: flex; align-items: center; justify-content: center; color: #60a5fa;">
+                    <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/><polyline points="10 17 15 12 10 7"/><line x1="15" y1="12" x2="3" y2="12"/></svg>
+                  </div>
+                </div>
+                <h4 style="color: var(--text-main); font-size: 0.95rem; margin-bottom: 0.35rem;">Log In to Superset</h4>
+                <p style="color: var(--text-muted); font-size: 0.825rem; line-height: 1.5;">Access your Apache Superset portal at <code>http://localhost:8088</code> using your administrative or Biz Ops analyst credentials.</p>
+              </div>
+              <div style="margin-top: 1rem; padding-top: 0.75rem; border-top: 1px solid rgba(255,255,255,0.05); font-size: 0.75rem; color: #94a3b8; display: flex; align-items: center; gap: 0.4rem;">
+                <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg> Default port: 8088
+              </div>
+            </div>
 
-          <h4 style="color: var(--text-main); margin-bottom: 0.75rem;">Option B: Programmatic Python Builder</h4>
-          <pre style="background: var(--bg-primary); padding: 1rem; border-radius: var(--radius-sm); border: 1px solid var(--border-color); color: #34d399; font-family: 'JetBrains Mono', monospace; font-size: 0.85rem; overflow-x: auto;">
-# Run the automated dashboard builder against local Superset
+            <!-- Step 2 -->
+            <div style="background: var(--bg-elevated); border: 1px solid var(--border-color); border-radius: var(--radius-md); padding: 1.25rem; display: flex; flex-direction: column; justify-content: space-between;">
+              <div>
+                <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 0.75rem;">
+                  <span style="font-size: 0.75rem; font-weight: 700; color: #a78bfa; text-transform: uppercase; letter-spacing: 0.05em;">Step 2</span>
+                  <div style="width: 32px; height: 32px; border-radius: 8px; background: rgba(167, 139, 250, 0.15); display: flex; align-items: center; justify-content: center; color: #a78bfa;">
+                    <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg>
+                  </div>
+                </div>
+                <h4 style="color: var(--text-main); font-size: 0.95rem; margin-bottom: 0.35rem;">Navigate to Dashboards</h4>
+                <p style="color: var(--text-muted); font-size: 0.825rem; line-height: 1.5;">Click on <strong>Dashboards</strong> in the global top navigation bar to open the centralized dashboard management inventory.</p>
+              </div>
+              <div style="margin-top: 1rem; padding-top: 0.75rem; border-top: 1px solid rgba(255,255,255,0.05); font-size: 0.75rem; color: #94a3b8; display: flex; align-items: center; gap: 0.4rem;">
+                <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg> Route: /dashboard/list/
+              </div>
+            </div>
+
+            <!-- Step 3 -->
+            <div style="background: var(--bg-elevated); border: 1px solid var(--border-color); border-radius: var(--radius-md); padding: 1.25rem; display: flex; flex-direction: column; justify-content: space-between;">
+              <div>
+                <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 0.75rem;">
+                  <span style="font-size: 0.75rem; font-weight: 700; color: #f59e0b; text-transform: uppercase; letter-spacing: 0.05em;">Step 3</span>
+                  <div style="width: 32px; height: 32px; border-radius: 8px; background: rgba(245, 158, 11, 0.15); display: flex; align-items: center; justify-content: center; color: #f59e0b;">
+                    <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/><circle cx="5" cy="12" r="1"/></svg>
+                  </div>
+                </div>
+                <h4 style="color: var(--text-main); font-size: 0.95rem; margin-bottom: 0.35rem;">Click Options & Select Import</h4>
+                <p style="color: var(--text-muted); font-size: 0.825rem; line-height: 1.5;">Click the <strong>⋯ (Options)</strong> menu button in the upper-right corner and select <strong>Import Dashboards</strong> from the dropdown.</p>
+              </div>
+              <div style="margin-top: 1rem; padding-top: 0.75rem; border-top: 1px solid rgba(255,255,255,0.05); font-size: 0.75rem; color: #94a3b8; display: flex; align-items: center; gap: 0.4rem;">
+                <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg> Opens file upload modal
+              </div>
+            </div>
+
+            <!-- Step 4 -->
+            <div style="background: var(--bg-elevated); border: 1px solid var(--border-color); border-radius: var(--radius-md); padding: 1.25rem; display: flex; flex-direction: column; justify-content: space-between;">
+              <div>
+                <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 0.75rem;">
+                  <span style="font-size: 0.75rem; font-weight: 700; color: #ec4899; text-transform: uppercase; letter-spacing: 0.05em;">Step 4</span>
+                  <div style="width: 32px; height: 32px; border-radius: 8px; background: rgba(236, 72, 153, 0.15); display: flex; align-items: center; justify-content: center; color: #ec4899;">
+                    <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 14.899A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.242"/><path d="M12 12v9"/><path d="m16 16-4-4-4 4"/></svg>
+                  </div>
+                </div>
+                <h4 style="color: var(--text-main); font-size: 0.95rem; margin-bottom: 0.35rem;">Upload Bundle ZIP</h4>
+                <p style="color: var(--text-muted); font-size: 0.825rem; line-height: 1.5;">Choose and upload <code>superset/dashboard_export.zip</code>. Confirm passwords or database credentials when prompted.</p>
+              </div>
+              <div style="margin-top: 1rem; padding-top: 0.75rem; border-top: 1px solid rgba(255,255,255,0.05); font-size: 0.75rem; color: #94a3b8; display: flex; align-items: center; gap: 0.4rem;">
+                <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg> Size: ~13.5 KB bundle
+              </div>
+            </div>
+
+            <!-- Step 5 -->
+            <div style="background: var(--bg-elevated); border: 1px solid var(--border-color); border-radius: var(--radius-md); padding: 1.25rem; display: flex; flex-direction: column; justify-content: space-between;">
+              <div>
+                <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 0.75rem;">
+                  <span style="font-size: 0.75rem; font-weight: 700; color: #10b981; text-transform: uppercase; letter-spacing: 0.05em;">Step 5</span>
+                  <div style="width: 32px; height: 32px; border-radius: 8px; background: rgba(16, 185, 129, 0.15); display: flex; align-items: center; justify-content: center; color: #10b981;">
+                    <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                  </div>
+                </div>
+                <h4 style="color: var(--text-main); font-size: 0.95rem; margin-bottom: 0.35rem;">Launch Dashboard</h4>
+                <p style="color: var(--text-muted); font-size: 0.825rem; line-height: 1.5;">The dashboard <em>"Pod Initiative SOP — Compliance Monitor"</em> and all 17 charts appear fully linked, configured, and ready for use.</p>
+              </div>
+              <div style="margin-top: 1rem; padding-top: 0.75rem; border-top: 1px solid rgba(255,255,255,0.05); font-size: 0.75rem; color: #34d399; display: flex; align-items: center; gap: 0.4rem;">
+                <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> 4 Tabs & Native Filters active
+              </div>
+            </div>
+          </div>
+
+          <!-- Code Runbook Toggle -->
+          <div style="background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-sm); padding: 1.25rem;">
+            <div style="font-size: 0.85rem; font-weight: 600; color: var(--text-main); margin-bottom: 0.5rem; display: flex; align-items: center; gap: 0.5rem;">
+              <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>
+              Alternative: Programmatic Python & CLI Exporter
+            </div>
+            <pre style="background: var(--bg-primary); padding: 1rem; border-radius: var(--radius-sm); border: 1px solid var(--border-color); color: #34d399; font-family: 'JetBrains Mono', monospace; font-size: 0.825rem; overflow-x: auto; margin: 0;">
+# 1. Build charts & dashboard into Superset SQLite models
 $env:SUPERSET_CONFIG_PATH = "superset/superset_config.py"
 python scripts/build_dashboard.py
+
+# 2. Package all assets into export zip bundle
 python scripts/export_dashboard_bundle.py
-          </pre>
+            </pre>
+          </div>
         </div>
       </div>
     </div>
