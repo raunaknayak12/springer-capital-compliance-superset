@@ -27,3 +27,13 @@
 | C23 | `2a81533` | 2026-10-27 | Raunak Nayak | ci: add CI and GitHub Pages deployment templates in ci/workflows |
 | C24 | `9154a5a` | 2026-10-27 | Raunak Nayak | chore(repo): update .gitignore for temporary upload duplicates and SQLite journals |
 | C25 | `0bd76ca` | 2026-10-27 | Raunak Nayak | docs: update and expand comprehensive project README and Superset guide |
+| C26 | `fa37aa5` | 2026-10-27 | Raunak Nayak | docs: refresh COMMIT_LOG.md with full conventional commit history |
+| C27 | `8a24a83` | 2026-10-28 | Raunak Nayak | feat(showcase): replace header action emojis with inline SVG icons |
+| C28 | `2b661e8` | 2026-10-28 | Raunak Nayak | feat(showcase): replace navigation tab emojis with bespoke inline SVGs |
+| C29 | `30296cd` | 2026-10-28 | Raunak Nayak | feat(showcase): replace status indicators and tooltip emojis with badge SVGs |
+| C30 | `7e243d1` | 2026-10-28 | Raunak Nayak | feat(showcase): add interactive 5-step Superset import walkthrough with SVG step icons |
+| C31 | `5e7ad5d` | 2026-10-28 | Raunak Nayak | feat(superset): add automated Superset REST API import script |
+| C32 | `1ec23eb` | 2026-10-28 | Raunak Nayak | docs: add interactive Superset import guide with SVG visual flow |
+| C33 | `e7b3d56` | 2026-10-28 | Raunak Nayak | test(validation): add tests for SVG rendering and zero emoji presence in index.html |
+| C34 | `ec6df54` | 2026-10-28 | Raunak Nayak | feat(showcase): add copy-to-clipboard actions and feedback to Superset walkthrough |
+| C35 | `20ade0e` | 2026-10-28 | Raunak Nayak | docs: update master README and Executive Report with SVG badges and 5-step Superset guide |
