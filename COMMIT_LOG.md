@@ -37,3 +37,5 @@
 | C33 | `e7b3d56` | 2026-10-28 | Raunak Nayak | test(validation): add tests for SVG rendering and zero emoji presence in index.html |
 | C34 | `ec6df54` | 2026-10-28 | Raunak Nayak | feat(showcase): add copy-to-clipboard actions and feedback to Superset walkthrough |
 | C35 | `20ade0e` | 2026-10-28 | Raunak Nayak | docs: update master README and Executive Report with SVG badges and 5-step Superset guide |
+| C36 | `53ea3e5` | 2026-10-28 | Raunak Nayak | docs: refresh COMMIT_LOG.md with complete 36-commit audit trail |
+| C37 | `2002ec5` | 2026-10-28 | Raunak Nayak | feat(docker): add complete multi-container docker-compose setup for Superset, Postgres, Redis and auto-import |
