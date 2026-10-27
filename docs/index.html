@@ -487,9 +487,15 @@
         </h2>
         <div class="filter-actions">
           <span id="filteredCountBadge" style="font-size: 0.8rem; color: var(--text-muted); font-weight: 500;">Showing 92 of 92 FO-Days</span>
-          <button class="btn-reset" id="resetFiltersBtn" onclick="resetFilters()">Reset All Filters</button>
-          <button class="btn-reset" style="border-color: rgba(59, 130, 246, 0.4); color: #93c5fd;" onclick="exportFilteredCSV()">📥 Export CSV</button>
-          <button class="btn-reset" style="border-color: rgba(16, 185, 129, 0.4); color: #6ee7b7;" onclick="window.print()">🖨️ Print Report</button>
+          <button class="btn-reset" id="resetFiltersBtn" onclick="resetFilters()">
+            <svg width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" style="vertical-align: -2px; margin-right: 4px;"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"/></svg>Reset All Filters
+          </button>
+          <button class="btn-reset" style="border-color: rgba(59, 130, 246, 0.4); color: #93c5fd;" onclick="exportFilteredCSV()">
+            <svg width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" style="vertical-align: -2px; margin-right: 4px;"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>Export CSV
+          </button>
+          <button class="btn-reset" style="border-color: rgba(16, 185, 129, 0.4); color: #6ee7b7;" onclick="window.print()">
+            <svg width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" style="vertical-align: -2px; margin-right: 4px;"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>Print Report
+          </button>
         </div>
       </div>
       <div class="filter-grid">
