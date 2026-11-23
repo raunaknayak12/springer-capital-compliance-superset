@@ -1,7 +1,7 @@
 # Pod Initiative SOP — Compliance Analytics & Dashboard
 **Enterprise Operational Compliance Monitoring Platform for Springer Capital Business Operations (Biz Ops)**
 
-[![Compliance Tests](https://img.shields.io/badge/tests-8%20passed-success.svg)](#automated-testing)
+[![Compliance Tests](https://img.shields.io/badge/tests-17%20passed-success.svg)](#automated-testing)
 [![Apache Superset](https://img.shields.io/badge/superset-v4.0%2B-blue.svg)](https://superset.apache.org/)
 [![Database](https://img.shields.io/badge/database-PostgreSQL%20%7C%20SQLite-336791.svg)](#data-model)
 [![Showcase Backup](https://img.shields.io/badge/showcase-HTML5%20%2F%20Chart.js-10b981.svg)](docs/index.html)
@@ -103,7 +103,7 @@ Compliance is evaluated at two distinct grains:
 │   └── Pod_Initiative_SOP_v2.docx     # Authoritative SOP document
 ├── etl/
 │   ├── clean_load.py                  # Core ETL pipeline and rule derivation
-│   └── test_cleaning.py               # ETL validation tests
+│   └── test_cleaning.py               # Automated ETL cleaning test suite (7 tests)
 ├── sql/
 │   ├── 01_schema.sql                  # PostgreSQL / SQLite compliance schema
 │   ├── 02_load.sql                    # Data load script
@@ -116,7 +116,7 @@ Compliance is evaluated at two distinct grains:
 │   ├── superset_config.py             # Superset server configuration
 │   └── README.md                      # Superset docker & setup instructions
 ├── tests/
-│   └── test_compliance_engine.py      # Automated 8-test validation test suite
+│   └── test_compliance_engine.py      # Automated compliance engine test suite (10 tests)
 └── scripts/
     ├── build_dashboard.py             # Programmatic dashboard & chart generator
     ├── export_dashboard_bundle.py     # Standalone dashboard bundle exporter
@@ -154,9 +154,14 @@ The fastest way to explore the data and visualizations without running Superset:
 2. Use interactive filters, switch across all 5 tabs, export filtered CSVs, or print PDF reports.
 
 ### Option 2: Run Automated Validation Tests
-Run the zero-dependency test suite:
+Run the comprehensive 17-test validation suite (covers SOP rules, canonical specialist mapping, streak window queries, and analytical view schemas):
 ```bash
+# Run full test suite (17 passed)
+pytest
+
+# Or execute individual test suites
 python -m unittest tests/test_compliance_engine.py -v
+python -m unittest etl/test_cleaning.py -v
 ```
 
 ### Option 3: Import into Existing Apache Superset (5-Step Official Procedure)
