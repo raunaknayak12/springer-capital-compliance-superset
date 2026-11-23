@@ -11,13 +11,15 @@
 
 ## 1. Overview & Business Context
 
-Springer Capital's **Pod Initiative SOP v2** (effective June 2026) governs daily task assignment, monitoring, and execution across Financial Outreach (FO) Pods. The SOP mandates:
+Developed during the **Artificial Intelligence & Biz Ops Internship** at **Springer Capital Investments LLC** (Aug 2026 – Nov 2026), this enterprise operational compliance monitoring platform enforces and monitors **Pod Initiative SOP v2** (effective June 2026) governing daily task assignment, monitoring, and execution across Financial Outreach (FO) Pods.
+
+The SOP mandates:
 1. Pod Managers (PMs) assign a minimum of **two initiatives** daily per FO.
 2. Every FO submits a **Daily Status Update by End-of-Day (EOD)** in the Outreach Activity Chat.
 3. Every reported initiative must have a completion symbol (**✅ Done**, **🟨 In Progress**, **❌ Not Done**) appended.
 4. FOs update standard CRM/Cadence tasks under Operations daily (§3.4.1).
 
-This platform ingests raw communication logs, applies automated compliance rules, computes persistent non-compliance streaks, and exposes an interactive **4-tab Apache Superset dashboard** paired with a zero-dependency **client-side showcase backup site**.
+This platform ingests raw communication logs, applies automated compliance rules, computes persistent non-compliance streaks, and exposes an interactive **4-tab Apache Superset dashboard** (filterable by pod, FO, date, and status) paired with a zero-dependency **client-side showcase backup site**.
 
 ---
 
@@ -181,7 +183,8 @@ python scripts/import_dashboard_api.py
 
 ## 8. Authors & Governance
 
-- **Client / Sponsor**: Springer Capital — Business Operations (Biz Ops)
-- **Author**: Raunak Nayak (`raunaknayak12`)
+- **Client / Sponsor**: Springer Capital Investments LLC — Business Operations (Biz Ops)
+- **Role**: Artificial Intelligence & Data Intern
+- **Author**: Raunak Nayak ([GitHub](https://github.com/raunaknayak12) · [LinkedIn](https://linkedin.com/in/raunak-nayak-5b937732a))
 - **Effective SOP**: Pod Initiative SOP v2 (June 2026)
-- **License**: Proprietary & Confidential — For Springer Capital Internal Operations
+- **License**: Internal Biz Ops Analytics — Springer Capital Investments LLC
